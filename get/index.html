@@ -4,19 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>نزّل «حيّ»</title>
-<meta name="description" content="نزّل «حيّ»: مواقيت الصلاة والأذان والأذكار والقرآن. مجاني، بلا إعلانات ولا حساب ولا تتبّع.">
+<meta name="description" content="نزّل «حيّ»: مواقيت الصلاة والأذان والأذكار والقرآن، على أندرويد (جوجل بلاي أو ملف مباشر) والآيفون (TestFlight). مجاني، بلا إعلانات ولا تتبّع.">
 <!-- 6 Nov 2026, his «صفحة ثابتة … على الجيت هاب عام مبدئيا دلوقتي لحد ما نطلعه على الماركت»: the link and QR on the
      pictures shared from Hayy land here; the button is the test build on Drive (hayy_latest.json's url) until Google Play.
      7 Nov, his «أيوه امشي» on mockup 1vZH75ji…: the day's picture, the screens, what is inside, the steps. Static, no
      script, no outside font (nothing to track). 7 Nov, his «عايزين نرفع فيه التيزرز ونحط فيه كذا صورة للابليكيشن»
      (the Sheikh's consent given by word, the written sheet coming): «يوم مع حيّ» 45 s on the page, the full cut a link;
-     twelve screens in the strip. The videos load only when pressed (preload none). -->
+     twelve screens in the strip. The videos load only when pressed (preload none).
+     29 Nov, his «انت هتنزل وتشيل اكيد القديم كله وتنزل الجديد»: every old picture and the old teaser gone; the day's picture
+     and fourteen screens shot on the S22 from beta.353 (name off, city Cairo; «احفظ وسمّع» from the build's own render until it reaches the phone); the new «يومك» video comes back in the
+     .teaser block when it is made. -->
 <style>
   :root { --bg: #f4f7f4; --ink: #1c2a23; --muted: #56675e; --line: #d6e0da; --accent: #2f6b55; --on-accent: #ffffff;
-          --card: #ffffff; --gold: #a07a2c; }
+          --card: #ffffff; --gold: #a07a2c; --tint: #e3efe8; --tint2: #f6eedb; }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #111815; --ink: #e3ebe6; --muted: #9db0a6; --line: #2a3731; --accent: #84c7a9; --on-accent: #0f1f18;
-            --card: #18211d; --gold: #d8b468; }
+            --card: #18211d; --gold: #d8b468; --tint: #1f3329; --tint2: #2c2718; }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
@@ -37,17 +40,24 @@
   .get:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
   .meta { font-size: 14px; color: var(--muted); margin-top: 8px; }
   .day { margin: 0; border-radius: 28px; overflow: hidden; box-shadow: 0 18px 40px rgba(20, 50, 38, .22); }
-  .day img { width: 100%; height: auto; display: block; aspect-ratio: 540 / 960; object-fit: cover; }
+  .day img { width: 100%; height: auto; display: block; aspect-ratio: 540 / 1055; object-fit: cover; }
   h2 { font-size: 1.45em; font-weight: 800; margin: 0 0 12px; }
   .strip { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory; }
   .strip figure { margin: 0; flex: 0 0 168px; scroll-snap-align: start; }
-  .strip img { width: 168px; aspect-ratio: 1080 / 2030; object-fit: cover; object-position: top; border-radius: 18px;
+  .strip img { width: 168px; aspect-ratio: 1080 / 2110; object-fit: cover; object-position: top; border-radius: 18px;
                border: 1px solid var(--line); display: block; }
   .strip figcaption { font-size: 14px; color: var(--muted); text-align: center; margin-top: 6px; }
-  .feats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 24px; margin: 0; padding: 0; list-style: none; }
-  .feats li { padding: 12px 0; border-top: 1px solid var(--line); }
-  .feats b { color: var(--accent); display: block; font-size: 1.05em; }
-  .feats span { color: var(--muted); font-size: 15px; }
+  .feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .feats li { margin: 0; padding: 16px 14px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+              display: flex; flex-direction: column; gap: 4px; }
+  .feats svg { width: 58px; height: 58px; padding: 9px; border-radius: 18px; margin-bottom: 6px;
+               background: linear-gradient(150deg, var(--tint), var(--tint2)); fill: none; stroke: var(--accent);
+               stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .feats svg .g { stroke: var(--gold); }
+  .feats svg .f { fill: var(--gold); fill-opacity: .18; }
+  .feats svg .w { fill: var(--gold); stroke: none; }
+  .feats b { color: var(--ink); display: block; font-size: 1.05em; }
+  .feats span { color: var(--muted); font-size: 14.5px; line-height: 1.65; }
   ol { margin: 0; padding: 18px 44px 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
   li { margin: 6px 0; }
   .soon { color: var(--muted); font-size: 15px; margin: 10px 0 0; }
@@ -58,12 +68,28 @@
   .teaser .more { display: inline-block; margin-top: 10px; font-weight: 700; }
   footer { border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; color: var(--muted); }
   footer p { margin: 4px 0; }
+  .ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .way { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; min-width: 0;
+         display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
+  .way.first { border: 2px solid var(--accent); }
+  .way > b { font-size: 17px; color: var(--accent); }
+  .way p { margin: 0; color: var(--muted); }
+  .way .get { margin-top: 6px; padding: 11px 18px; font-size: 1em; text-align: center; }
+  .way .get.alt { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+  .way .meta { margin-top: 0; font-size: 13px; }
+  .way small { color: var(--muted); font-size: 13px; }
+  ol { list-style-type: arabic-indic; }
+  ol.mini { margin: 4px 0 0; padding: 0 20px 0 0; background: none; border: 0; border-radius: 0; font-size: 14px; }
+  ol.mini li { margin: 3px 0; }
   a { color: var(--accent); }
   [lang="en"] { direction: ltr; text-align: left; }
   @media (max-width: 620px) {
     .hero { grid-template-columns: 1fr; text-align: center; }
     .day { width: 230px; max-width: 100%; margin: 0 auto; order: -1; }
-    .feats { grid-template-columns: 1fr; }
+    .feats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .feats li { padding: 12px; }
+    .feats svg { width: 48px; height: 48px; padding: 7px; }
+    .ways { grid-template-columns: 1fr; }
     .teaser { grid-template-columns: 1fr; text-align: center; }
     .teaser video { width: 260px; max-width: 100%; margin: 0 auto; }
   }
@@ -75,69 +101,109 @@
     <div>
       <h1>حيّ</h1>
       <p class="tag">مواقيت الصلاة والأذان والأذكار والقرآن، ماشي مع يومك.</p>
-      <p class="muted">مجاني، بلا إعلانات ولا حساب ولا تتبّع.</p>
-      <a class="get" href="https://drive.usercontent.google.com/download?id=1xNc3y8APNRAtHCscHtLbG3XIZhTtizb5&amp;export=download&amp;confirm=t">نزّل «حيّ» لأندرويد</a>
-      <div class="meta">نسخة تجريبية · حوالي ٩٥ ميجا · أندرويد ٧ أو أحدث</div>
+      <p class="muted">مجاني، بلا إعلانات ولا تتبّع، ومش محتاج حساب.</p>
+      <p class="muted">على أندرويد والآيفون، وفي أي بلد في الدنيا، وبـ٧ لغات.</p>
     </div>
-    <figure class="day"><img src="img/day.webp" width="540" height="960" alt="«حيّ» على الشاشة الساعة ٧:٤٠ الصبح: القرآن معاك في الطريق"></figure>
+    <figure class="day"><img src="img/n_day.webp" width="540" height="1055" alt="الرئيسية في «حيّ»: العشا اتأذّن، وصورة مسجد اليوم، ومواقيت الصلاة"></figure>
   </section>
 
-  <section class="teaser">
-    <video controls playsinline preload="none" poster="img/teaser.webp" src="video/hayy_day_45s.mp4"
-           aria-label="يوم مع «حيّ»: فيديو ٤٥ ثانية"></video>
-    <div>
-      <h2>يوم مع «حيّ»</h2>
-      <p class="muted">من الفجر لحد العشا: الأذان في وقته، والقرآن في الطريق، والأذكار، والمعايدة اللي تبعتها لحبايبك.</p>
-      <a class="more" href="video/hayy_day_full.mp4">الفيديو كامل (دقيقتين) ←</a>
+  <!-- 28 Nov 2026, his «لو مفيهاش ان في نسخه للايفون ضيفها … وفي تجربة على جوجل بلاي»: three ways in, Play first. The Play
+       copy (app.hayy.adhan) and the Drive copy (app.hayy.adhan.preview) are two apps: both on one phone sound every adhan
+       twice, so the Play card says to remove the Drive copy first. The iPhone is TestFlight by invitation (no public link). -->
+  <section id="get">
+    <h2>نزّله</h2>
+    <div class="ways">
+      <div class="way first" id="play">
+        <b>أندرويد: تجربة جوجل بلاي بالإيميل</b>
+        <p>النسخة التجريبية من المتجر نفسه، وبتتحدّث لوحدها.</p>
+        <a class="get" href="mailto:marsa.fde@gmail.com?subject=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AC%D8%B1%D8%A8%20%C2%AB%D8%AD%D9%8A%D9%91%C2%BB%20%D9%85%D9%86%20%D8%AC%D9%88%D8%AC%D9%84%20%D8%A8%D9%84%D8%A7%D9%8A&amp;body=%D8%A5%D9%8A%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%AC%D9%8A%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D9%84%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%3A%20%0A%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%20">ابعت إيميلك وانضم</a>
+        <ol class="mini">
+          <li>ابعتلنا إيميل الجيميل اللي على الموبايل، ونضيفك للتجربة.</li>
+          <li>لما نرد عليك، افتح <a href="https://play.google.com/apps/testing/app.hayy.adhan">لينك التجربة</a> بنفس الحساب واضغط زرار الانضمام.</li>
+          <li>بعدها «نزّله من جوجل بلاي» وثبّته عادي.</li>
+        </ol>
+        <small>لو «حيّ» عندك من الملف، <b>امسحه الأول</b>: الاتنين على موبايل واحد هيأذّنوا مرتين.</small>
+      </div>
+      <div class="way">
+        <b>أندرويد: من غير إيميل</b>
+        <p>نزّل الملف على طول وثبّته بإيدك. متاح لحد ١٥ ديسمبر بس، لحد ما النسخة النهائية تنزل على جوجل بلاي إن شاء الله.</p>
+        <a class="get alt" href="https://drive.usercontent.google.com/download?id=1xNc3y8APNRAtHCscHtLbG3XIZhTtizb5&amp;export=download&amp;confirm=t">نزّل «حيّ» لأندرويد</a>
+        <div class="meta">نسخة تجريبية · حوالي ١٤٠ ميجا · أندرويد ٧ أو أحدث</div>
+        <small><a href="install/">الخطوات بالصور، من أول التنزيل لحد ما يفتح ←</a></small>
+      </div>
+      <div class="way" id="iphone">
+        <b>آيفون: على TestFlight</b>
+        <p>فيه نسخة آيفون من «حيّ»، بتتجرّب بدعوة من أبل على تطبيق TestFlight.</p>
+        <a class="get alt" href="mailto:marsa.fde@gmail.com?subject=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AC%D8%B1%D8%A8%20%C2%AB%D8%AD%D9%8A%D9%91%C2%BB%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A2%D9%8A%D9%81%D9%88%D9%86&amp;body=%D8%A5%D9%8A%D9%85%D9%8A%D9%84%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%A3%D8%A8%D9%84%20%28Apple%20ID%29%20%D8%A7%D9%84%D9%84%D9%8A%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%A2%D9%8A%D9%81%D9%88%D9%86%3A%20%0A%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%20">اطلب دعوة الآيفون</a>
+        <ol class="mini">
+          <li>ابعتلنا إيميل حساب أبل اللي على الآيفون.</li>
+          <li>هتوصلك دعوة من أبل على نفس الإيميل: افتحها من الآيفون.</li>
+          <li>نزّل TestFlight من الـApp Store، ومنه ثبّت «حيّ».</li>
+        </ol>
+        <div class="meta">آيفون بـiOS ١٥٫٥ أو أحدث</div>
+      </div>
     </div>
   </section>
+
 
   <section>
     <h2>من جوّه البرنامج</h2>
     <div class="strip">
-      <figure><img src="img/times.webp" loading="lazy" alt="الرئيسية بمواقيت الصلاة"><figcaption>مواقيت يومك</figcaption></figure>
-      <figure><img src="img/ramadani.webp" loading="lazy" alt="ثيم «ليالي الوصل» الرمضاني"><figcaption>ليالي الوصل</figcaption></figure>
-      <figure><img src="img/azhari.webp" loading="lazy" alt="ثيم «رواق السكينة»"><figcaption>رواق السكينة</figcaption></figure>
-      <figure><img src="img/adhan.webp" loading="lazy" alt="شاشة الأذان بصورة المغرب"><figcaption>الأذان في وقته</figcaption></figure>
-      <figure><img src="img/mushaf.webp" loading="lazy" alt="صفحة من المصحف"><figcaption>المصحف المطبوع</figcaption></figure>
-      <figure><img src="img/recite.webp" loading="lazy" alt="آية الكرسي والقارئ يقرأها"><figcaption>التلاوة آية بآية</figcaption></figure>
-      <figure><img src="img/hub_light.webp" loading="lazy" alt="صمّم وشارك: معايدة ورسالة الجمعة وآية وحديث وذكر"><figcaption>صمّم وشارك</figcaption></figure>
-      <figure><img src="img/friday.webp" loading="lazy" alt="رسالة «جمعة مباركة» بصوت القارئ"><figcaption>رسالة الجمعة</figcaption></figure>
-      <figure><img src="img/studio.webp" loading="lazy" alt="معايدة العيد بمشهد مرسوم"><figcaption>معايدة بلمستك</figcaption></figure>
-      <figure><img src="img/adhkar.webp" loading="lazy" alt="الأذكار"><figcaption>الأذكار بالصوت</figcaption></figure>
-      <figure><img src="img/duas.webp" loading="lazy" alt="الأدعية ودعاء اليوم"><figcaption>دعاء اليوم</figcaption></figure>
-      <figure><img src="img/voice.webp" loading="lazy" alt="قول الأمر بصوتك"><figcaption>بصوتك</figcaption></figure>
+      <figure><img src="img/n_layali.webp" width="336" height="656" loading="lazy" alt="ثيم «ليالي الوصل» الرمضاني على الرئيسية"><figcaption>ليالي الوصل</figcaption></figure>
+      <figure><img src="img/n_riwaq.webp" width="336" height="656" loading="lazy" alt="ثيم «رواق السكينة» على الرئيسية"><figcaption>رواق السكينة</figcaption></figure>
+      <figure><img src="img/n_adhan_en.webp" width="336" height="656" loading="lazy" alt="شاشة الأذان بالإنجليزي ودعاء بعد الأذان"><figcaption>الأذان بلغتك</figcaption></figure>
+      <figure><img src="img/n_home_tr.webp" width="336" height="656" loading="lazy" alt="الرئيسية بالتركي في القاهرة"><figcaption>٧ لغات</figcaption></figure>
+      <figure><img src="img/n_mushaf.webp" width="336" height="656" loading="lazy" alt="صفحة من المصحف المطبوع"><figcaption>المصحف المطبوع</figcaption></figure>
+      <figure><img src="img/n_recite.webp" width="336" height="656" loading="lazy" alt="الآية بتتظلّل والقارئ بيقرأها"><figcaption>التلاوة آية بآية</figcaption></figure>
+      <figure><img src="img/n_hifz.webp" width="336" height="656" loading="lazy" alt="«احفظ وسمّع»: كلمات مستخبية من سورة الملك تكمّلها"><figcaption>احفظ وسمّع</figcaption></figure>
+      <figure><img src="img/n_tafsir.webp" width="336" height="656" loading="lazy" alt="كتب التفسير اللي في البرنامج"><figcaption>كتب التفسير</figcaption></figure>
+      <figure><img src="img/n_adhkar.webp" width="336" height="656" loading="lazy" alt="الأذكار وورد اليوم"><figcaption>الأذكار والورد</figcaption></figure>
+      <figure><img src="img/n_radio.webp" width="336" height="656" loading="lazy" alt="راديو حيّ على الهوا و«احفظ وسمّع»"><figcaption>راديو حيّ</figcaption></figure>
+      <figure><img src="img/n_puzzle.webp" width="336" height="656" loading="lazy" alt="لعبة «كمّل الذكر على رفّه» والجامع متجمّع"><figcaption>كمّل الذكر</figcaption></figure>
+      <figure><img src="img/n_studio.webp" width="336" height="656" loading="lazy" alt="صمّم وشارك: معايدة ورسالة الجمعة وآية وحديث وذكر"><figcaption>صمّم وشارك</figcaption></figure>
+      <figure><img src="img/n_card.webp" width="336" height="656" loading="lazy" alt="كارت معايدة بلمستك"><figcaption>معايدة بلمستك</figcaption></figure>
+      <figure><img src="img/n_inherit.webp" width="336" height="656" loading="lazy" alt="حساب المواريث"><figcaption>المواريث</figcaption></figure>
     </div>
   </section>
 
   <section>
     <h2>فيه إيه</h2>
     <ul class="feats">
-      <li><b>الأذان في وقته</b><span>بأصوات مشايخ، والفجر بـ«الصلاة خير من النوم»، وصامت وقت الصلاة.</span></li>
-      <li><b>المصحف</b><span>الصفحة المطبوعة، والتلاوة آية بآية، و«اتبعني» وإنت بتقرا.</span></li>
-      <li><b>الأذكار والأدعية</b><span>الصباح والمساء والسبحة، ودعاء جديد كل ما تفتح.</span></li>
-      <li><b>صمّم وشارك</b><span>معايدة العيد والجمعة بمشهد مرسوم، صورة أو فيديو.</span></li>
-      <li><b>بصوتك</b><span>قول «شغّل سورة الكهف» أو «أدعية الكرب» وهو يفتحها.</span></li>
-      <li><b>رمضان والأعياد</b><span>شكل رمضاني، والسحور والإفطار، وتكبيرات العيد.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c-3 3-5 6-5 9h10c0-3-2-6-5-9z"/><path d="M20 15h8v4h-8zM21 19h6v21h-6zM18 40h12"/><path d="M24 3v3"/><path class="g" d="M33 18c2 2 2 6 0 8M36 15c4 4 4 10 0 14M15 18c-2 2-2 6 0 8M12 15c-4 4-4 10 0 14"/></svg><b>الأذان في وقته</b><span>بأصوات مشايخ، والفجر بـ«الصلاة خير من النوم»، وصامت وقت الصلاة.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M9 24h30M24 9c-5 5-5 25 0 30M24 9c5 5 5 25 0 30M12 16h24M12 32h24"/><path class="g f" d="M35 6c-3 0-5 2-5 5 0 4 5 8 5 8s5-4 5-8c0-3-2-5-5-5z"/><circle class="w" cx="35" cy="11" r="1.6"/></svg><b>في أي حتة في الدنيا</b><span>مواقيت أي مدينة في أي بلد، و٧ لغات: عربي وإنجليزي وفرنساوي وألماني وتركي وإيطالي وملايو.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 14c-4-3-10-4-15-3v22c5-1 11 0 15 3 4-3 10-4 15-3V11c-5-1-11 0-15 3z"/><path d="M24 14v22"/><path class="g" d="M12 40l24-6M36 40L12 34"/></svg><b>المصحف</b><span>الصفحة المطبوعة، والتلاوة آية بآية، و«اتبعني» وإنت بتقرا، والورد اليومي.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 18c-4-3-10-4-15-3v22c5-1 11 0 15 3 4-3 10-4 15-3V15c-5-1-11 0-15 3z"/><path d="M24 18v22"/><path class="g" d="M20 10c2-2 6-2 8 0M17 7c4-4 10-4 14 0"/><path class="g" d="M28 28l3 3 5-6"/></svg><b>احفظ وسمّع</b><span>اسمع الآيات وردّدها، احفظها بألعاب صغيرة، وسمّعها بصوتك ويقولك حفظت قد إيه.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M22 13c-4-2-9-3-13-2v20c4-1 9 0 13 2z"/><path d="M22 13c3-2 7-3 11-2v6"/><circle class="g" cx="31" cy="27" r="6"/><path class="g" d="M35.5 31.5L41 37"/></svg><b>التفسير</b><span>كذا كتاب تفسير للآية اللي قدامك، ومنها بالصوت. وقريبًا في رمضان: تفسير الشيخ الشعراوي وابن كثير حكاية بصوت بشري.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="17" width="34" height="22" rx="5"/><circle class="g" cx="17" cy="28" r="5"/><path d="M27 24h9M27 28h9M27 32h6M12 17l20-9"/><circle class="g f" cx="32" cy="8" r="1.8"/></svg><b>راديو حيّ</b><span>قرآن طول اليوم ماشي على مواعيد الصلاة في مدينتك، ويسكت مع الأذان. وقريبًا راديو رمضان بتفاسير ودروس المشايخ.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="20" r="11" stroke-dasharray="0.1 5.3" stroke-width="4.2"/><path class="g" d="M24 31v6"/><path class="g f" d="M21 37h6l-1 6h-4z"/></svg><b>الأذكار والأدعية</b><span>الصباح والمساء والنوم، و«ختم الصلاة»، والسبحة، ودعاء جديد كل ما تفتح.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 40V27c0-6 4-9 10-12 6 3 10 6 10 12v13"/><path d="M24 15v-4M10 40h28M21 40v-6a3 3 0 0 1 6 0v6"/><path class="g f" d="M38 5c-2.5 0-4.5 2-4.5 4.5C33.5 13 38 17 38 17s4.5-4 4.5-7.5C42.5 7 40.5 5 38 5z"/><circle class="w" cx="38" cy="9.5" r="1.4"/></svg><b>مساجد قريبة</b><span>المساجد اللي حواليك والطريق ليها.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14h8a3 3 0 1 1 6 0h8v8a3 3 0 1 0 0 6v8h-8a3 3 0 1 1-6 0h-8z"/><path class="g" d="M38 8l1.2 2.6L42 11l-2 2 .5 2.8L38 14.5l-2.5 1.3.5-2.8-2-2 2.8-.4z"/></svg><b>ألعاب الذكر</b><span>خمس ألعاب صغيرة كل يوم بالأذكار اللي بتقولها.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36"/><path d="M10 40V29h20v11"/><path d="M12 29c0-6 3-10 8-11 5 1 8 5 8 11"/><path d="M20 18v-4"/><circle class="w" cx="20" cy="11.5" r="1.8"/><path d="M17 40v-5a3 3 0 0 1 6 0v5"/><rect class="g f" x="33" y="34" width="9" height="6" rx="1"/><rect class="g f" x="34.5" y="26" width="7" height="6" rx="1"/></svg><b>مسجد الأسبوع</b><span>كل حاجة تخلّصها، سؤال أو حفظ أو لعبة، بتحط طوبة، والجامع بيكمل في أسبوع.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="10" width="24" height="30" rx="4"/><path d="M13 30l5-6 4 4 3-3 4 5M13 34h14"/><circle class="g" cx="24" cy="17" r="2.5"/><path class="g" d="M30 20l9-7M39 13h-5M39 13v5"/></svg><b>صمّم وشارك</b><span>معايدة ورسالة الجمعة وآية وحديث وذكر، صورة أو فيديو.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8v30M16 40h16M10 14h28"/><path class="g" d="M10 14l-5 11h10zM38 14l-5 11h10z"/><path class="g" d="M5 25a5 3 0 0 0 10 0M33 25a5 3 0 0 0 10 0"/></svg><b>المواريث</b><span>احسب نصيب كل وارث بالخطوات.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="6" width="12" height="22" rx="6"/><path d="M12 22a12 12 0 0 0 24 0M24 34v6M18 40h12"/><path class="g" d="M39 12c2 2 2 6 0 8M9 12c-2 2-2 6 0 8"/></svg><b>بصوتك</b><span>قول «شغّل سورة الكهف» أو «أدعية الكرب» وهو يفتحها.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path class="g" d="M17 9a13 13 0 1 0 13 20A11 11 0 0 1 17 9z"/><path d="M34 6v4M30 10h8l-1 4h-6zM31 14c-2 2-2 4-2 7s1 6 5 8c4-2 5-5 5-8s0-5-2-7z"/><path d="M34 29v4"/></svg><b>رمضان والأعياد</b><span>شكل رمضاني، والسحور والإفطار، وتكبيرات العيد.</span></li>
     </ul>
   </section>
 
   <section>
-    <h2>إزاي تنزّله</h2>
+    <h2>لو نزّلت الملف من الدرايف</h2>
     <ol>
-      <li>اضغط «نزّل» فوق، هيفتح المتصفح.</li>
+      <li>اضغط «نزّل «حيّ» لأندرويد» فوق، هيفتح المتصفح.</li>
       <li>لو سأل، اضغط «التنزيل على أي حال».</li>
       <li>لما التنزيل يخلص اضغط «فتح»، وبعدين «تثبيت».</li>
       <li>أول مرة بس: لو طلب «السماح من هذا المصدر»، فعّله وارجع كمّل.</li>
     </ol>
     <p><a href="install/"><b>الخطوات بالصور، من أول التنزيل لحد ما يفتح ←</b></a></p>
-    <p class="soon">قريب على Google Play إن شاء الله، ووقتها الزرار ده هيوديك هناك على طول.</p>
+    <p class="soon">وعلى جوجل بلاي مش محتاج الخطوات دي: المتجر بيثبّته ويحدّثه لوحده.</p>
   </section>
 
   <footer>
     <p><a href="../">«حيّ»</a> · <a href="../privacy/">سياسة الخصوصيّة</a> · <a href="mailto:marsa.fde@gmail.com">راسلنا</a></p>
-    <p lang="en">Hayy for Android: prayer times, adhan, adhkar and Quran. Free, no ads, no account, no tracking. A test build until it reaches Google Play.
-    <a href="https://drive.usercontent.google.com/download?id=1xNc3y8APNRAtHCscHtLbG3XIZhTtizb5&amp;export=download&amp;confirm=t">Download</a> ·
+    <p lang="en">Hayy: prayer times, adhan, adhkar and Quran, in any country and in 7 languages. Free, no ads, no tracking, no account needed.
+    Android: <a href="https://play.google.com/apps/testing/app.hayy.adhan">join the Google Play test</a> (remove the Drive copy first, or the adhan sounds twice)
+    or <a href="https://drive.usercontent.google.com/download?id=1xNc3y8APNRAtHCscHtLbG3XIZhTtizb5&amp;export=download&amp;confirm=t">download the file</a>.
+    iPhone: a TestFlight invitation — <a href="mailto:marsa.fde@gmail.com?subject=Hayy%20on%20iPhone">send us your Apple ID email</a>.
     <a href="../privacy/">Privacy policy</a></p>
   </footer>
 </main>
