@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>«حيّ» · سياسة الخصوصيّة</title>
-<!-- 1.4.1 (10 Nov 2026), published by his «أيوه، انشرها»: Codex IOS-231 — the name and account number kept from the first sign-in (intro, children), time-sensitive and the alarm not promised · 1.4.0 (10 Nov 2026), published on hayy-site by his «أيوه، انشرها»: + «على الآيفون» / "On the iPhone" (notifications, AlarmKit, location, microphone, speech recognition, add to Photos, camera line, Apple analytics) · 1.3.0 (9 Nov 2026), published on hayy-site by his «أيوه، انشرها»: + «صوت حيّ» (Cloudflare Worker hayy-community.hayy-app.workers.dev, Google sign-in) · 1.2.2's download service (dataSync, beta.164) and listening log (counters only) · static, no script -->
+<!-- 1.7.0 (3 Dec 2026), his «انا بصراحة عايز الايميلات لان انا الاسامي كلها وهمية جدا»: the server keeps the
+     account's email, seen by the administrator alone (sign-in and review lines).
+     1.6.0 (16 Nov 2026), his «وصفحة الخصوصية الخاصة بالبرنامج» — brought up to beta.286: «راديو حيّ» (the day's plan from our server with no account, its spare file on GitHub, its ayat from the recitations' sources), the trial build's check for a newer version, «تحديث البرنامج» opening the browser, Cloudflare's relay for a live room, a mosque's «مسؤول» request and «إدارة حيّ»'s review, «الطريق» by Apple Maps on the iPhone, the header's version (it still said 1.4.1); the iPhone section from the iPhone session's draft (TestFlight, the alarm asked only when he turns it on, the precise place in «مساجد قريبة») · 1.5.1 (14 Nov 2026), his «إضافة مسجد»: the map from tiles.openfreemap.org («من الخريطة») and a pasted location read on the phone or, a short Google link, followed by our server · 1.5.0 (14 Nov 2026), his «أيوه ضيفه» on the precise place: + «مساجد قريبة» (the list by its 2 km square, the point checked once and not kept, a place or a word kept with the account number, the walk via OpenRouteService from a point rounded to ~30 m, kept 30 days) + ACCESS_FINE_LOCATION only there · 1.4.1 (10 Nov 2026), published by his «أيوه، انشرها»: Codex IOS-231 — the name and account number kept from the first sign-in (intro, children), time-sensitive and the alarm not promised · 1.4.0 (10 Nov 2026), published on hayy-site by his «أيوه، انشرها»: + «على الآيفون» / "On the iPhone" (notifications, AlarmKit, location, microphone, speech recognition, add to Photos, camera line, Apple analytics) · 1.3.0 (9 Nov 2026), published on hayy-site by his «أيوه، انشرها»: + «صوت حيّ» (Cloudflare Worker hayy-community.hayy-app.workers.dev, Google sign-in) · 1.2.2's download service (dataSync, beta.164) and listening log (counters only) · static, no script -->
 <style>
   :root { --bg: #f7f8f6; --ink: #1d2a24; --muted: #5b6b63; --line: #d9e0dc; --card: #ffffff; --accent: #2f6b55; }
   @media (prefers-color-scheme: dark) {
@@ -33,37 +35,56 @@
 
 <section lang="ar" dir="rtl">
 <h1>«حيّ» · سياسة الخصوصيّة</h1>
-<p class="muted">النسخة 1.4.1 · ١٠ نوفمبر ٢٠٢٦ · التطبيق <code>app.hayy.adhan</code> · العنوان: https://hatem240.github.io/hayy-site/privacy/</p>
+<p class="muted">النسخة 1.7.0 — ٣ ديسمبر ٢٠٢٦ · التطبيق <code>app.hayy.adhan</code> · العنوان: https://hatem240.github.io/hayy-site/privacy/</p>
 
-<p>«حيّ» تطبيق أذان ومواقيت وأذكار وقرآن، مجّانيّ خالص لوجه الله، <strong>بلا إعلانات ولا تتبّع، ولا حساب إلّا إن اخترت «صوت حيّ» بنفسك</strong>. المواقيت وحساب القبلة والأذكار والإعدادات كلّها تعمل وتُحفظ على هاتفك، ولا نجمع عنك شيئًا منها. ولا يُحفظ عندنا شيء إلّا إن دخلت «صوت حيّ»: اسمك ورقم حسابك عند Google من أوّل دخول، وما تنشره أنت فيه (تحت).</p>
+<p>«حيّ» تطبيق أذان ومواقيت وأذكار وقرآن، مجّانيّ خالص لوجه الله، <strong>بلا إعلانات ولا تتبّع، ولا حساب إلّا إن اخترت «صوت حيّ» بنفسك</strong>. المواقيت وحساب القبلة والأذكار والإعدادات كلّها تعمل وتُحفظ على هاتفك، ولا نجمع عنك شيئًا منها. ولا يُحفظ عندنا شيء إلّا إن دخلت بحساب Google في «صوت حيّ» أو «مساجد قريبة»: اسمك ورقم حسابك عند Google من أوّل دخول، وما تنشره أو تضيفه أنت فيهما (تحت).</p>
 
+<p>مواقيت الأماكن خارج الدول الأربع تُحسب على الهاتف باستخدام الموقع التقريبي وطريقة الحساب التي تختارها، وتُعرض بتوقيت الهاتف. قائمة المدن العالمية من GeoNames (CC BY 4.0) مضمّنة في التطبيق وتُقرأ محليًّا لتسمية المكان؛ لا يخرج الموقع بسبب هذا الحساب أو البحث. اختيار اللغة وإعدادات الحساب تُحفظ على الهاتف.</p>
+<p>تتضمن «مساجد قريبة» بيانات مساجد من OpenStreetMap في مصر وإسبانيا وإيطاليا. تُجلب قائمة المساجد عند فتح الخدمة كما هو موضح أدناه؛ ولا يضيف ذلك جهة اتصال جديدة أو تتبّعًا في الخلفية.</p>
 <h2>ما يغادر هاتفك</h2>
-<p>لا يتّصل «حيّ» بالإنترنت إلّا ليُنزّل ملفًّا تطلبه أنت (تضغط «تنزيل»، أو تشغّل تلاوة آية لم تُنزَّل بعد، أو تطلب شرح حديث)، أو حين تستعمل «صوت حيّ» بنفسك. ولا يتّصل إلّا بهذه المصادر:</p>
+<p>لا يتّصل «حيّ» بالإنترنت إلّا ليُنزّل ملفًّا تطلبه أنت (تضغط «تنزيل»، أو تشغّل تلاوة آية لم تُنزَّل بعد، أو تطلب شرح حديث)، أو حين تستعمل «صوت حيّ» أو «مساجد قريبة» أو «راديو حيّ» بنفسك. ولا يتّصل إلّا بهذه المصادر:</p>
 <div class="wrap"><table>
 <tr><th>الوجهة</th><th>ما يُنزَّل منها</th></tr>
-<tr><td><code>raw.githubusercontent.com</code></td><td>ملفّات «حيّ» من مستودعه العامّ على GitHub: صفحات المصحف المصوَّر وخطوطه، والتفسير، وكتب الحديث، ونموذج المتابعة بالصوت، والوسائط.</td></tr>
-<tr><td><code>tanzil.net</code> · <code>everyayah.com</code> · <code>quran.ksu.edu.sa</code></td><td>تلاوة الآية بصوت القارئ الذي تختاره، ملفّ لكلّ آية.</td></tr>
+<tr><td><code>raw.githubusercontent.com</code></td><td>ملفّات «حيّ» من مستودعه العامّ على GitHub: صفحات المصحف المصوَّر وخطوطه، والتفسير، وكتب الحديث، ونموذج المتابعة بالصوت، والوسائط، والملفّ الاحتياطيّ لبرنامج «راديو حيّ». والنسخة التجريبيّة (التي تُنزَّل من خارج المتجر) تسأل منه عن رقم آخر نسخة حين تفتحها؛ نسخة المتجر لا تفعل ذلك.</td></tr>
+<tr><td><code>tanzil.net</code> · <code>everyayah.com</code> · <code>quran.ksu.edu.sa</code></td><td>تلاوة الآية بصوت القارئ الذي تختاره، ملفّ لكلّ آية. ومنها آيات «راديو حيّ» حين تشغّله.</td></tr>
 <tr><td><code>hadeethenc.com</code></td><td>الشرح المختصر لحديث واحد حين تضغط «الشرح المختصر».</td></tr>
-<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>خدمة «صوت حيّ» على Cloudflare، حين تفتح «صوت حيّ» أو تسجّل الدخول أو تنشر أو تبلّغ (تفاصيلها تحت).</td></tr>
+<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>خادم «حيّ» على Cloudflare: «صوت حيّ» حين تفتحه أو تسجّل الدخول أو تنشر أو تبلّغ، و«مساجد قريبة» وأقرب مسجد في الرئيسيّة (تفاصيلهما تحت)، وبرنامج اليوم لـ«راديو حيّ» حين تفتحه أو تشغّله (سؤال بلا حساب ولا موقع، مرّة كلّ ربع ساعة).</td></tr>
+<tr><td><code>tiles.openfreemap.org</code></td><td>صور الخريطة (من OpenStreetMap) حين تختار مكان مسجد «من الخريطة» في «إضافة مسجد». تأخذ المنطقة التي تعرضها الخريطة، بلا حساب ولا اسم.</td></tr>
+<tr><td><code>turn.cloudflare.com</code></td><td>مُرحِّل Cloudflare للبثّ المباشر في «صوت حيّ»: يمرّ منه صوت الغرفة مشفّرًا حين لا يصل هاتفان ببعضهما مباشرة، ولا يُحفظ.</td></tr>
 </table></div>
 <p>طلبات التنزيل تحمل عنوان الملفّ المطلوب فقط: لا حساب ولا موقع ولا معرّف للجهاز ولا تسجيل صوت. وهذه المواقع تستقبل، كأيّ موقع، عنوان الشبكة (IP) الذي يصلها منه الطلب، بحسب سياسة كلّ منها. وكلّ طلب يُكتب في سجلّ الأحداث على هاتفك وحده.</p>
-<p>أزرار «قيّم «حيّ»» و«أرسل لصديق» و«ابعت للتجربة» و«انضم لقائمة التجربة» و«راسلنا» و«أبلغ عن عطل» و«مشاركة سجلّ التنبيهات» وصور Pinterest تفتح تطبيقًا آخر تختاره أنت (المتجر · المشاركة · البريد · المتصفّح)، ولا يُرسل شيء إلّا إذا أرسلته أنت بيدك. رسالة العطل تحمل طراز الهاتف وإصدار Android وإصدار «حيّ» واسم مدينتك وحالة الأذونات وآخر الأحداث وملاحظتك، ومعها سجلّ التنبيهات وسجلّ الأحداث، وسجلّ دقّة السماع يسجّل عدّادات وقياسات فقط، من غير كلماتك أو نصّ الآية، وتراها كاملة قبل أن ترسلها. ورسالة «انضم لقائمة التجربة» تحمل البريد الذي تكتبه أنت فيها.</p>
+<p>أزرار «قيّم «حيّ»» و«أرسل لصديق» و«ابعت للتجربة» و«انضم لقائمة التجربة» و«راسلنا» و«أبلغ عن عطل» و«مشاركة سجلّ التنبيهات» و«تحديث البرنامج» (يفتح المتصفّح على ملفّ النسخة في Google Drive) وصور Pinterest تفتح تطبيقًا آخر تختاره أنت (المتجر · المشاركة · البريد · المتصفّح)، ولا يُرسل شيء إلّا إذا أرسلته أنت بيدك. رسالة العطل تحمل طراز الهاتف وإصدار Android وإصدار «حيّ» واسم مدينتك وحالة الأذونات وآخر الأحداث وملاحظتك، ومعها سجلّ التنبيهات وسجلّ الأحداث، وسجلّ دقّة السماع يسجّل عدّادات وقياسات فقط، من غير كلماتك أو نصّ الآية، وتراها كاملة قبل أن ترسلها. ورسالة «انضم لقائمة التجربة» تحمل البريد الذي تكتبه أنت فيها.</p>
 
 <h2>«صوت حيّ» (اختياريّ)</h2>
 <p>«صوت حيّ» مساحة لحلقات صوتيّة وبثّ مباشر بين المستخدمين. لا يعمل إلّا إن دخلت بحساب Google بنفسك ووافقت على شروطه. خادمه على Cloudflare (<code>hayy-community.hayy-app.workers.dev</code>)، وهذا ما يحدث فيه:</p>
 <ul>
-<li><strong>الدخول:</strong> يرسل «حيّ» رمز الدخول الذي تعطيه Google، فيتأكّد الخادم منه. يحفظ الخادم رقم حسابك عند Google واسمك فيه فقط، ولا يحفظ بريدك ولا يظهر رقم حسابك لأحد. ويعطيك جلسة صالحة ٢٤ ساعة.</li>
+<li><strong>الدخول:</strong> يرسل «حيّ» رمز الدخول الذي تعطيه Google، فيتأكّد الخادم منه. يحفظ الخادم رقم حسابك عند Google واسمك وبريدك فيه. البريد يراه مدير «حيّ» وحده، ليعرف أصحاب الحسابات ويتواصل معهم عند الحاجة، ولا يظهر لأيّ مستخدم آخر، ولا يُباع ولا يُشارك مع أحد، ويُمحى مع حسابك. ولا يظهر رقم حسابك لأحد. ويعطيك جلسة صالحة ٢٤ ساعة.</li>
 <li><strong>ما تنشره:</strong> الحلقة التي تسجّلها وتختار نشرها (الصوت وعنوانها ووصفها واسمك عليها) تُحفظ على Cloudflare، وتبقى «قيد المراجعة» لا يسمعها أحد حتّى تُعتمد.</li>
 <li><strong>البلاغات والحظر:</strong> البلاغ الذي ترسله (ما بلّغت عنه وسببه) وقائمة من حظرتهم.</li>
-<li><strong>البثّ المباشر:</strong> يمرّ الخادم رسائل الاتصال بين المشاركين في الذاكرة فقط، وتُمسح حين تنتهي الغرفة. والميكروفون لا يُنقل إلّا حين تبدأ البثّ أو تتكلّم فيه.</li>
+<li><strong>البثّ المباشر:</strong> يمرّ الخادم رسائل الاتصال بين المشاركين في الذاكرة فقط، وتُمسح حين تنتهي الغرفة. والميكروفون لا يُنقل إلّا حين تبدأ البثّ أو تتكلّم فيه. والصوت يذهب بين الهواتف مباشرة، أو عبر مُرحِّل Cloudflare (أعلاه) مشفّرًا حين يتعذّر ذلك.</li>
 <li><strong>الحذف:</strong> «حذف الحساب ومشاركاتي» داخل «صوت حيّ» يمسح حسابك وحلقاتك وأصواتها وقائمة حظرك من الخادم، وتبقى بلاغاتك بلا اسم.</li>
 </ul>
 <p>وCloudflare تستقبل، كأيّ موقع، عنوان الشبكة (IP) الذي يصلها منه الطلب، بحسب سياستها.</p>
+
+<h2>«مساجد قريبة» (اختياريّ)</h2>
+<p>المساجد والزوايا اللي حواليك وخدماتها، يحكيها المصلّين. الأماكن نفسها من OpenStreetMap. وهذا ما يحدث فيها:</p>
+<ul>
+<li><strong>القائمة وأقرب مسجد في الرئيسيّة:</strong> يرسل «حيّ» رقم المربّع اللي إنت فيه (حوالي ٢ كم)، مش مكانك، ويحسب المسافة على هاتفك.</li>
+<li><strong>إضافة مكان أو كلمة عليه</strong> (أيوه موجود · خدمة · اسم · مكان مش مظبوط): بحساب Google. يرسل «حيّ» مكانك مرّة واحدة ليتأكّد الخادم أنّك جنب المكان (٤٠٠ متر)، ولا يحفظه. ويحفظ الخادم المكان الذي أضفته بنقطته ورقم حسابك، وكلمتك برقم حسابك لتُحسب مرّة واحدة، ودرجة ثقة حسابك من كلماته.</li>
+<li><strong>مسافة المشي:</strong> يرسل «حيّ» رقم المسجد ومكانك مقرّبًا لحوالي ٣٠ مترًا إلى خادمنا، فيسأل الخادم <code>openrouteservice.org</code> (من HeiGIT في ألمانيا) عن طريق المشي، من غير حساب ولا اسم ولا عنوان الشبكة الخاصّ بك. ويحفظ الخادم المشوار (النقطة المقرّبة والمسجد والمسافة) ٣٠ يومًا ليجيب به من يسأل من نفس المكان.</li>
+<li><strong>«إضافة مسجد»</strong> (للحسابات الموثوقة): مكانه إمّا مكانك وأنت عنده، أو نقطة تختارها على الخريطة، أو لوكيشن اتبعتلك تلصقه. اللوكيشن يُقرأ على هاتفك، إلّا اللينك المختصر من خرائط Google فيفتحه خادمنا عند Google ليعرف نقطته، ولا يحفظه. ويحفظ الخادم المسجد بنقطته وخدماته واسم المسؤول الذي تكتبه، برقم حسابك.</li>
+<li><strong>«مسؤول» المسجد:</strong> إن طلبت أن تكون مسؤولًا عن مسجد، يحفظ الخادم طلبك برقم حسابك واسمك، ويراه الموثوقون القريبون ليؤكّدوه.</li>
+<li><strong>المراجعة:</strong> إدارة «حيّ» ترى ما أُضيف (المكان والاسم والخدمة) واسم الحساب الذي أضافه ودرجة ثقته، لتعتمده أو تمسح المخالف. ولا ترى مكانك.</li>
+<li><strong>«الطريق»</strong> يفتح تطبيق الخرائط على هاتفك على نقطة المسجد (خرائط Google، وعلى الآيفون خرائط Apple)، وما بعدها بحسب سياسة صاحب الخرائط.</li>
+<li><strong>الحذف:</strong> المكان الذي أضفته تمسحه بنفسك قبل أن يتأكّد، أو راسلنا ونمسح ما أضفته وكلماتك.</li>
+</ul>
 
 <h2>الأذونات ولماذا (Android)</h2>
 <div class="wrap"><table>
 <tr><th>الإذن</th><th>لماذا</th></tr>
 <tr><td>الإنترنت</td><td>لتنزيل ما تطلبه، ولـ«صوت حيّ» إن استعملته (أعلاه).</td></tr>
+<tr><td>حالة الشبكة</td><td>تأتي مع خريطة «ضيف مكان»: تعرف بها الخريطة هل الهاتف متّصل قبل أن تطلب صورها. لا تسألك، ولا يُرسل منها شيء.</td></tr>
+<tr><td>حالة الواي فاي</td><td>مثلها، مع الخريطة نفسها. لا تسألك، ولا يُرسل منها شيء.</td></tr>
 <tr><td>الإشعارات</td><td>لتصلك تنبيهات الصلاة والتذكيرات.</td></tr>
 <tr><td>المنبّهات الدقيقة</td><td>ليُرفع الأذان في دقيقة دخول الوقت نفسها.</td></tr>
 <tr><td>جدولة المنبّهات الدقيقة (Android 12)</td><td>الإذن نفسه على Android 12 وحده.</td></tr>
@@ -72,19 +93,21 @@
 <tr><td>خدمة في المقدّمة لتشغيل الصوت</td><td>نوع تلك الخدمة: تشغيل الصوت.</td></tr>
 <tr><td>خدمة في المقدّمة للتنزيل</td><td>ليكمل تنزيل المصحف أو التلاوات الذي بدأته أنت، مع إشعار يتيح إيقافه.</td></tr>
 <tr><td>إبقاء الهاتف مستيقظًا</td><td>كي لا ينام الهاتف في منتصف الأذان.</td></tr>
+<tr><td>الاهتزاز</td><td>يهتزّ الهاتف هزّة قصيرة في «سمّع» حين تُقرأ كلمة على غير وجهها، لتنتبه وأنت تسمّع.</td></tr>
 <tr><td>الشاشة الكاملة فوق القفل</td><td>تظهر شاشة الأذان و«صلّيت؟» فوق قفل الشاشة كالمنبّه.</td></tr>
-<tr><td>الموقع التقريبيّ</td><td>اختياريّ: يُطلب حين تضغط «من موقعي». وإن سمحت به، يحدّث «حيّ» مدينتك حين تفتحه (مرّة كلّ ثلاث ساعات على الأكثر) لتبقى المواقيت على مكانك. يُختار به أقرب مدينة على هاتفك، ولا يُرسل، ولا يُتابَع في الخلفيّة.</td></tr>
+<tr><td>الموقع التقريبيّ</td><td>اختياريّ: يُطلب حين تضغط «من موقعي». وإن سمحت به، يحدّث «حيّ» مدينتك حين تفتحه (مرّة كلّ ساعة على الأكثر) لتبقى المواقيت على مكانك. يُختار به أقرب مدينة على هاتفك، ولا يُرسل، ولا يُتابَع في الخلفيّة. أمّا في «مساجد قريبة» فيُستعمل كما سبق.</td></tr>
+<tr><td>الموقع الدقيق</td><td>اختياريّ: يُطلب في «مساجد قريبة» فقط، لتكون المسافة صحيحة ولتضيف مكانًا أو تؤكّده وأنت عنده (أعلاه). المواقيت تبقى على الموقع التقريبيّ. ولا يُتابَع في الخلفيّة.</td></tr>
 <tr><td>الميكروفون</td><td>اختياريّ: يُطلب حين تضغط زرّ الميكروفون. <strong>المتابعة بالصوت في المصحف والتلاوة</strong> يفهمها نموذج داخل «حيّ» على هاتفك، ولا يُحفظ الصوت ولا يُرسل. <strong>الأوامر الصوتيّة والبحث بصوتك</strong> يسمعها مُتعرِّف الكلام في هاتفك: على الجهاز نفسه حين يتيحه هاتفك (Android 12 فأحدث)، وإلّا خدمة التعرّف في الهاتف (Google عادةً) التي قد ترسل الصوت إلى صانعها بحسب سياسته، وتقول لك بطاقة الأمر ذلك قبل أن تسمع. «حيّ» نفسه لا يحفظ ما سمعه ولا يرسله. أمّا <strong>«صوت حيّ»</strong> فيسجّل الحلقة التي تختار تسجيلها، ولا تُرفع إلّا إن نشرتها، وينقل صوتك في البثّ الذي تبدؤه أو تنضمّ إليه.</td></tr>
 <tr><td>الوصول إلى «عدم الإزعاج»</td><td>اختياريّ: لميزة «صامت أثناء الصلاة» وحدها، يُطلب حين تفعّلها.</td></tr>
 </table></div>
 
 <h2>على الآيفون</h2>
-<p>«حيّ» على الآيفون هو التطبيق نفسه بنفس المعرّف <code>app.hayy.adhan</code>، ويُنزَّل ويُحدَّث من App Store. وكلّ ما سبق في هذه الصفحة ينطبق عليه: نفس مصادر التنزيل، ونفس «صوت حيّ» بحساب Google، ولا إعلانات ولا تتبّع. أمّا أذونات Android في الجدول السابق فلا وجود لها على الآيفون، والذي يطلبه هناك هو هذا فقط:</p>
+<p>«حيّ» على الآيفون هو التطبيق نفسه بنفس المعرّف <code>app.hayy.adhan</code>، ويُنزَّل ويُحدَّث من App Store (ومن TestFlight في فترة التجربة). وكلّ ما سبق في هذه الصفحة ينطبق عليه: نفس مصادر التنزيل، ونفس «صوت حيّ» و«مساجد قريبة» بحساب Google، ونفس «راديو حيّ»، ولا إعلانات ولا تتبّع. أمّا أذونات Android في الجدول السابق فلا وجود لها على الآيفون، والذي يطلبه هناك هو هذا فقط:</p>
 <div class="wrap"><table>
 <tr><th>الإذن على الآيفون</th><th>لماذا</th></tr>
 <tr><td>الإشعارات</td><td>لتصلك تنبيهات الصلاة والتذكيرات. وتنبيهات الأذان والإقامة يطلب لها «حيّ» أن تكون «حسّاسة للوقت»، ويقرّر الآيفون وإعداداتك إن كانت تصل في وضع التركيز. والمواعيد مسجّلة على الهاتف، ويطلب «حيّ» من الآيفون تحديثها في الخلفيّة دون أن يرسل شيئًا.</td></tr>
-<tr><td>المنبّهات</td><td>منبّه الآيفون نفسه، على iOS 26 فأحدث. اختياريّ: يُطلب مرّة بعد الإشعارات، لأنّ «شاشة الأذان والهاتف مقفول» تعمل من البداية، أو حين تشغّل «صحيان الفجر». ليرنّ الأذان كالمنبّه ولو كان الهاتف صامتًا، ولو رفضت تبقى الإشعارات كما هي. المنبّهات تُسجَّل على الهاتف وحده.</td></tr>
-<tr><td>الموقع أثناء الاستخدام</td><td>اختياريّ: مثل Android تمامًا. يُطلب حين تضغط «من موقعي»، ويُختار به أقرب مدينة على هاتفك، ولا يُرسل، ولا يُتابَع في الخلفيّة.</td></tr>
+<tr><td>المنبّهات</td><td>منبّه الآيفون نفسه، على iOS 26 فأحدث. اختياريّ: لا يُطلب إلّا حين تشغّل أنت «الأذان كمنبّه والهاتف مقفول» أو «صحيان الفجر». ليرنّ الأذان كالمنبّه ولو كان الهاتف صامتًا، ولو رفضت يبقى الأذان إشعارات كما هو. المنبّهات تُسجَّل على الهاتف وحده.</td></tr>
+<tr><td>الموقع أثناء الاستخدام</td><td>اختياريّ: مثل Android تمامًا. يُطلب حين تضغط «من موقعي»، ويُختار به أقرب مدينة على هاتفك، ولا يُرسل، ولا يُتابَع في الخلفيّة. وفي «مساجد قريبة» يُستعمل كما سبق في قسمها، ويطلب «حيّ» هناك «الموقع الدقيق» لتكون المسافة صحيحة؛ وإن أطفأته من إعدادات الآيفون بقيت المسافات تقريبيّة.</td></tr>
 <tr><td>الميكروفون</td><td>اختياريّ: يُطلب حين تضغط زرّ الميكروفون. «اتبعني» والمتابعة بالصوت يفهمها نموذج داخل «حيّ» على هاتفك، ولا يُحفظ الصوت ولا يُرسل. و«صوت حيّ» كما سبق.</td></tr>
 <tr><td>التعرّف على الكلام</td><td>اختياريّ: للأوامر الصوتيّة والبحث بصوتك. يسمعها مُتعرِّف الكلام في الآيفون: على الجهاز نفسه حين يتيحه آيفونك للعربيّة، وإلّا خدمة Apple التي قد ترسل الصوت إلى Apple بحسب سياستها، وتقول لك بطاقة الأمر ذلك قبل أن تسمع. «حيّ» نفسه لا يحفظ ما سمعه ولا يرسله.</td></tr>
 <tr><td>الإضافة إلى الصور</td><td>اختياريّ: يُطلب حين تضغط «احفظها» على صورة أو كارت أو فيديو صنعته. إضافة فقط، فلا يرى «حيّ» صورك ولا يقرؤها.</td></tr>
@@ -96,13 +119,13 @@
 <p>أصوات الأذان والأذكار داخل التطبيق، ولا يُنشر صوت لقارئ أو مؤذّن إلّا بما يسمح به. التلاوات من مصادرها المذكورة أعلاه بحسب تراخيصها، ونصّ الآيات من مشروع تنزيل بإسناده كما في «عن «حيّ»».</p>
 
 <h2>الأطفال</h2>
-<p>خارج «صوت حيّ» لا يطلب «حيّ» اسمًا ولا عمرًا ولا بريدًا، ولا يجمع بيانات من أحد. و«صوت حيّ» لا يعمل إلّا بحساب Google، وبشروط Google لأعمار أصحاب الحسابات.</p>
+<p>خارج «صوت حيّ» و«مساجد قريبة» لا يطلب «حيّ» اسمًا ولا عمرًا ولا بريدًا، ولا يجمع بيانات من أحد. و«صوت حيّ» والإضافة في «مساجد قريبة» لا يعملان إلّا بحساب Google، وبشروط Google لأعمار أصحاب الحسابات.</p>
 
 <h2>حذف البيانات</h2>
-<p>كلّ ما يحفظه «حيّ» (إعداداتك · تنزيلاتك · سجلّاتك · صورك وأصواتك) على هاتفك وحده، ولا نسخة عندنا منه. لحذفه كلّه: احذف التطبيق، أو امسح بياناته من إعدادات الهاتف. وما نشرته في «صوت حيّ» تمسحه بـ«حذف الحساب ومشاركاتي» داخله (أعلاه)، أو راسلنا ونمسحه نحن.</p>
+<p>كلّ ما يحفظه «حيّ» (إعداداتك · تنزيلاتك · سجلّاتك · صورك وأصواتك) على هاتفك وحده، ولا نسخة عندنا منه. لحذفه كلّه: احذف التطبيق، أو امسح بياناته من إعدادات الهاتف. وما نشرته في «صوت حيّ» تمسحه بـ«حذف الحساب ومشاركاتي» داخله (أعلاه)، أو راسلنا ونمسحه نحن. وما أضفته في «مساجد قريبة» كما في قسمها أعلاه.</p>
 
 <h2>التغييرات</h2>
-<p>خدمات المجتمع «صوت حيّ» اختياريّة، ولا تعمل إلّا بدخولك وموافقتك (أعلاه). وإن أُضيفت خدمة أخرى تحتاج حسابًا أو ترسل بيانات، فلن تعمل إلّا بموافقتك، وتُحدَّث هذه الصفحة قبلها.</p>
+<p>خدمات المجتمع («صوت حيّ» والإضافة في «مساجد قريبة») اختياريّة، ولا تعمل إلّا بدخولك وموافقتك (أعلاه). وإن أُضيفت خدمة أخرى تحتاج حسابًا أو ترسل بيانات، فلن تعمل إلّا بموافقتك، وتُحدَّث هذه الصفحة قبلها.</p>
 
 <h2>التواصل</h2>
 <p><a href="mailto:marsa.fde@gmail.com">marsa.fde@gmail.com</a></p>
@@ -112,37 +135,56 @@
 
 <section lang="en" dir="ltr">
 <h1>Hayy · Privacy policy</h1>
-<p class="muted">Version 1.4.1 · 10 November 2026 · app <code>app.hayy.adhan</code> · address: https://hatem240.github.io/hayy-site/privacy/</p>
+<p class="muted">Version 1.7.0 · 3 December 2026 · app <code>app.hayy.adhan</code> · address: https://hatem240.github.io/hayy-site/privacy/</p>
 
-<p>Hayy is a free prayer-times, adhan, adhkar and Quran app, made purely for the sake of God, with <strong>no ads and no tracking, and no account unless you choose "Hayy Voice" yourself</strong>. Prayer times, the qibla, the adhkar and your settings all work and stay on your phone, and we collect none of it. Nothing is kept on our side unless you sign in to "Hayy Voice": your name and Google account number from your first sign-in, and what you publish there (below).</p>
+<p>Hayy is a free prayer-times, adhan, adhkar and Quran app, made purely for the sake of God, with <strong>no ads and no tracking, and no account unless you choose "Hayy Voice" yourself</strong>. Prayer times, the qibla, the adhkar and your settings all work and stay on your phone, and we collect none of it. Nothing is kept on our side unless you sign in with Google in "Hayy Voice" or "Nearby mosques": your name and Google account number from your first sign-in, and what you publish or add there (below).</p>
 
+<p>Prayer times outside the four country tables are calculated on your phone using your approximate location and chosen calculation method, and displayed in your phone’s time zone. The GeoNames world-city list (CC BY 4.0) is bundled with the app and read locally to name the place. This calculation and lookup do not send your location anywhere. Language and calculation preferences stay on your phone.</p>
+<p>Nearby mosques includes OpenStreetMap mosque data for Egypt, Spain and Italy. Mosque lists are fetched when you open the service as described below. This adds no new network destination or background tracking.</p>
 <h2>What leaves your phone</h2>
-<p>Hayy goes online only to download a file you ask for (you tap "Download", play a verse's recitation not yet downloaded, or ask for a hadith's explanation), or when you use "Hayy Voice" yourself, and only these places:</p>
+<p>Hayy goes online only to download a file you ask for (you tap "Download", play a verse's recitation not yet downloaded, or ask for a hadith's explanation), or when you use "Hayy Voice", "Nearby mosques" or "Hayy Radio" yourself, and only these places:</p>
 <div class="wrap"><table>
 <tr><th>Destination</th><th>What is downloaded</th></tr>
-<tr><td><code>raw.githubusercontent.com</code></td><td>Hayy's own files from its public GitHub repository: the printed Mushaf's pages and fonts, tafsir, hadith books, the follow-by-voice model and media.</td></tr>
-<tr><td><code>tanzil.net</code> · <code>everyayah.com</code> · <code>quran.ksu.edu.sa</code></td><td>A verse's recitation by the reciter you choose, one file per verse.</td></tr>
+<tr><td><code>raw.githubusercontent.com</code></td><td>Hayy's own files from its public GitHub repository: the printed Mushaf's pages and fonts, tafsir, hadith books, the follow-by-voice model, media, and the spare file of "Hayy Radio"'s programme. The trial build (installed from outside the store) asks it for the latest version's number when you open it; the store build does not.</td></tr>
+<tr><td><code>tanzil.net</code> · <code>everyayah.com</code> · <code>quran.ksu.edu.sa</code></td><td>A verse's recitation by the reciter you choose, one file per verse. This includes the verses of "Hayy Radio" when you play it.</td></tr>
 <tr><td><code>hadeethenc.com</code></td><td>The short explanation of one hadith, when you tap it.</td></tr>
-<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>The "Hayy Voice" service on Cloudflare, when you open "Hayy Voice", sign in, publish or report (details below).</td></tr>
+<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>Hayy's server on Cloudflare: "Hayy Voice" when you open it, sign in, publish or report, and "Nearby mosques" with the nearest mosque on the home screen (details below), and the day's programme of "Hayy Radio" when you open or play it (asked with no account or location, once every quarter of an hour).</td></tr>
+<tr><td><code>tiles.openfreemap.org</code></td><td>The map's pictures (from OpenStreetMap) when you pick a mosque's point "from the map" in "Add a mosque". It receives the area the map shows, with no account or name.</td></tr>
+<tr><td><code>turn.cloudflare.com</code></td><td>Cloudflare's relay for live rooms in "Hayy Voice": the room's audio passes through it encrypted when two phones cannot reach each other directly, and is not kept.</td></tr>
 </table></div>
 <p>Download requests carry only the address of the file asked for: no account, location, device identifier or recording. Like any website, these sites receive the network (IP) address the request comes from, under their own policies. Every request is written to the event log on your phone alone.</p>
-<p>The rate, share, "send to a tester", "join the testers' list", contact, report-a-fault and share-the-log buttons and the Pinterest pictures open another app you choose (the store, the share sheet, mail, the browser). Nothing is sent unless you send it yourself. A fault report carries the phone model, the Android and Hayy versions, your city's name, the permissions' state, the latest events and your note, with the alert and event logs attached; the listening-accuracy log contains counters and measurements only, without your recognised words or verse text, and you see all of it before you send it. The "join the testers' list" mail carries the address you type in it.</p>
+<p>The rate, share, "send to a tester", "join the testers' list", contact, report-a-fault, share-the-log and "Update the app" (it opens the browser at the build's file on Google Drive) buttons and the Pinterest pictures open another app you choose (the store, the share sheet, mail, the browser). Nothing is sent unless you send it yourself. A fault report carries the phone model, the Android and Hayy versions, your city's name, the permissions' state, the latest events and your note, with the alert and event logs attached; the listening-accuracy log contains counters and measurements only, without your recognised words or verse text, and you see all of it before you send it. The "join the testers' list" mail carries the address you type in it.</p>
 
 <h2>"Hayy Voice" (optional)</h2>
 <p>"Hayy Voice" is a space for audio episodes and live rooms between users. It works only if you sign in with a Google account yourself and accept its terms. Its server is on Cloudflare (<code>hayy-community.hayy-app.workers.dev</code>), and this is what happens there:</p>
 <ul>
-<li><strong>Signing in:</strong> Hayy sends the sign-in token Google gives it, and the server checks it. The server keeps only your Google account number and your name on it; it does not keep your email, and your account number is shown to no one. You get a session valid for 24 hours.</li>
+<li><strong>Signing in:</strong> Hayy sends the sign-in token Google gives it, and the server checks it. The server keeps your Google account number, your name and your email on it. The email is seen by Hayy's administrator alone, to know who holds the accounts and to reach them when needed; no other user sees it, it is never sold or shared, and it is erased with your account. Your account number is shown to no one. You get a session valid for 24 hours.</li>
 <li><strong>What you publish:</strong> an episode you record and choose to publish (the audio, its title, description and your name on it) is stored on Cloudflare and stays "under review", heard by no one, until approved.</li>
 <li><strong>Reports and blocking:</strong> a report you send (what you reported and why) and the list of people you blocked.</li>
-<li><strong>Live rooms:</strong> the server passes the connection messages between participants in memory only, erased when the room ends. The microphone is carried only when you start or speak in a room.</li>
+<li><strong>Live rooms:</strong> the server passes the connection messages between participants in memory only, erased when the room ends. The microphone is carried only when you start or speak in a room. The audio goes between the phones directly, or encrypted through Cloudflare's relay (above) when that is not possible.</li>
 <li><strong>Deleting:</strong> "Delete my account and posts" inside "Hayy Voice" erases your account, your episodes and their audio and your block list from the server; your reports stay without your name.</li>
 </ul>
 <p>Like any website, Cloudflare receives the network (IP) address a request comes from, under its own policy.</p>
+
+<h2>"Nearby mosques" (optional)</h2>
+<p>The mosques and prayer rooms around you and what they offer, told by the people who pray there. The places themselves come from OpenStreetMap. This is what happens:</p>
+<ul>
+<li><strong>The list and the nearest mosque on the home screen:</strong> Hayy sends the number of the square you are in (about 2 km), not your location, and works out the distance on your phone.</li>
+<li><strong>Adding a place or a word on one</strong> (it exists · a service · a name · a wrong point): with a Google account. Hayy sends your location once so the server can check you are near the place (400 m); it is not kept. The server keeps a place you add with its point and your account number, your word with your account number so it counts once, and your account's trust level from its words.</li>
+<li><strong>Walking distance:</strong> Hayy sends the mosque's number and your location rounded to about 30 m to our server, which asks <code>openrouteservice.org</code> (by HeiGIT, Germany) for the walking route, without your account, name or network address. The server keeps the walk (the rounded point, the mosque and the distance) for 30 days, to answer others asking from the same spot.</li>
+<li><strong>"Add a mosque"</strong> (trusted accounts): its point is where you stand, a point you pick on the map, or a location someone sent you that you paste. The location is read on your phone, except a short Google Maps link, which our server opens at Google to find its point, and does not keep. The server keeps the mosque with its point, its services and the responsible person's name you write, with your account number.</li>
+<li><strong>A mosque's "responsible person":</strong> if you ask to be responsible for a mosque, the server keeps your request with your account number and name, and the trusted accounts nearby see it to confirm it.</li>
+<li><strong>Review:</strong> Hayy's administration sees what was added (the place, the name, the service), the name of the account that added it and its trust level, to approve it or erase what breaks the rules. It does not see your location.</li>
+<li><strong>"Directions"</strong> opens the maps app on your phone at the mosque's point (Google Maps; Apple Maps on the iPhone); what follows is under that maps provider's policy.</li>
+<li><strong>Deleting:</strong> you can delete a place you added yourself before it is confirmed, or write to us and we erase what you added and your words.</li>
+</ul>
 
 <h2>Permissions and why (Android)</h2>
 <div class="wrap"><table>
 <tr><th>Permission</th><th>Why</th></tr>
 <tr><td>Internet</td><td>To download what you ask for, and for "Hayy Voice" if you use it (above).</td></tr>
+<tr><td>Network state</td><td>Comes with the map of "Add a place": the map checks the phone is online before asking for its tiles. No question to you, nothing sent.</td></tr>
+<tr><td>Wi-Fi state</td><td>The same, for the same map. No question to you, nothing sent.</td></tr>
 <tr><td>Notifications</td><td>To deliver the prayer alerts and reminders.</td></tr>
 <tr><td>Exact alarms</td><td>So the adhan sounds at the very minute the prayer time begins.</td></tr>
 <tr><td>Schedule exact alarms (Android 12)</td><td>The same grant, on Android 12 only.</td></tr>
@@ -151,19 +193,21 @@
 <tr><td>Foreground service: media playback</td><td>That service's type: playing sound.</td></tr>
 <tr><td>Foreground service: downloads</td><td>To continue a Mushaf or recitation download you started, with a notification that lets you stop it.</td></tr>
 <tr><td>Keep awake</td><td>So the phone does not sleep in the middle of the adhan.</td></tr>
+<tr><td>Vibration</td><td>A short buzz in "Recite" when a word is said as another, so you notice while you recite.</td></tr>
 <tr><td>Full screen over the lock screen</td><td>The adhan screen and "Have you prayed?" show over the lock screen, like an alarm.</td></tr>
-<tr><td>Approximate location</td><td>Optional: asked when you tap "From my location". If you allow it, Hayy updates your city when you open it (at most once every three hours) so the times follow you. It picks the nearest city on your phone, is not sent, and is never tracked in the background.</td></tr>
+<tr><td>Approximate location</td><td>Optional: asked when you tap "From my location". If you allow it, Hayy updates your city when you open it (at most once an hour) so the times follow you. It picks the nearest city on your phone, is not sent, and is never tracked in the background. In "Nearby mosques" it is used as described above.</td></tr>
+<tr><td>Precise location</td><td>Optional: asked in "Nearby mosques" only, so the distance is right and so you can add or confirm a place while you are at it (above). Prayer times keep the approximate location. Never tracked in the background.</td></tr>
 <tr><td>Microphone</td><td>Optional: asked only when you tap a microphone button. <strong>Following by voice in the Mushaf and the recitation</strong> is understood by a model inside Hayy, on your phone; the sound is neither kept nor sent. <strong>Voice commands and voice search</strong> are heard by your phone's speech recognizer: on the device itself where your phone offers it (Android 12 and later), otherwise the phone's recognition service (usually Google's), which may send the voice to its maker under its own policy; the command card tells you so before it listens. Hayy itself neither keeps nor sends what was heard. <strong>"Hayy Voice"</strong> records the episode you choose to record, uploaded only if you publish it, and carries your voice in a live room you start or join.</td></tr>
 <tr><td>Do Not Disturb access</td><td>Optional: for "Silent during prayer" alone, asked when you turn it on.</td></tr>
 </table></div>
 
 <h2>On the iPhone</h2>
-<p>Hayy on the iPhone is the same app with the same identifier, <code>app.hayy.adhan</code>, installed and updated from the App Store. Everything above applies to it: the same download sources, the same "Hayy Voice" with a Google account, no ads and no tracking. The Android permissions in the table above do not exist on the iPhone. There it asks only for these:</p>
+<p>Hayy on the iPhone is the same app with the same identifier, <code>app.hayy.adhan</code>, installed and updated from the App Store (and from TestFlight during testing). Everything above applies to it: the same download sources, the same "Hayy Voice" and "Nearby mosques" with a Google account, the same "Hayy Radio", no ads and no tracking. The Android permissions in the table above do not exist on the iPhone. There it asks only for these:</p>
 <div class="wrap"><table>
 <tr><th>Permission on the iPhone</th><th>Why</th></tr>
 <tr><td>Notifications</td><td>So prayer alerts and reminders reach you. Hayy asks for the adhan and iqama alerts to be "time sensitive"; the iPhone and your settings decide whether they reach you in a Focus. The times are scheduled on the phone, and Hayy asks the iPhone to refresh them in the background without sending anything.</td></tr>
-<tr><td>Alarms (AlarmKit, iOS 26 and later)</td><td>Optional: asked once after notifications, because "Adhan screen while locked" is on from the start, or when you turn on "Fajr waking". It lets the adhan ring like an alarm, even with the phone on silent. If you decline, the notifications stay as they are. The alarms are set on the phone alone.</td></tr>
-<tr><td>Location while using the app</td><td>Optional, exactly as on Android: asked when you tap "From my location". It picks the nearest city on your phone, is never sent, and is not followed in the background.</td></tr>
+<tr><td>Alarms (AlarmKit, iOS 26 and later)</td><td>Optional: asked only when you yourself turn on "Adhan as an alarm while locked" or "Fajr waking". It lets the adhan ring like an alarm, even with the phone on silent. If you decline, the adhan stays as notifications. The alarms are set on the phone alone.</td></tr>
+<tr><td>Location while using the app</td><td>Optional, exactly as on Android: asked when you tap "From my location". It picks the nearest city on your phone, is never sent, and is not followed in the background. In "Nearby mosques" it is used as that section says, and Hayy asks there for "Precise Location" so the distance is right; if you turn it off in the iPhone's settings the distances stay approximate.</td></tr>
 <tr><td>Microphone</td><td>Optional: asked when you tap a microphone button. "Follow me" and following by voice are understood by a model inside Hayy, on your phone; the sound is neither kept nor sent. "Hayy Voice" as above.</td></tr>
 <tr><td>Speech recognition</td><td>Optional: for voice commands and voice search. They are heard by the iPhone's speech recognizer: on the device itself where your iPhone offers it for Arabic, otherwise Apple's service, which may send the voice to Apple under its own policy; the command card tells you so before it listens. Hayy itself neither keeps nor sends what was heard.</td></tr>
 <tr><td>Add to Photos</td><td>Optional: asked when you tap "Save" on a picture, card or video you made. Adding only: Hayy neither sees nor reads your photos.</td></tr>
@@ -175,13 +219,13 @@
 <p>The adhan and adhkar voices are inside the app, and no reciter's or muezzin's voice is published beyond what they allow. Recitations come from the sources above under their licences, and the verse text from the Tanzil project with its attribution, as shown in "About Hayy".</p>
 
 <h2>Children</h2>
-<p>Outside "Hayy Voice", Hayy asks for no name, age or email and collects data from no one. "Hayy Voice" works only with a Google account, under Google's age rules for account holders.</p>
+<p>Outside "Hayy Voice" and "Nearby mosques", Hayy asks for no name, age or email and collects data from no one. "Hayy Voice" and adding in "Nearby mosques" work only with a Google account, under Google's age rules for account holders.</p>
 
 <h2>Deleting your data</h2>
-<p>Everything Hayy keeps (settings, downloads, logs, your pictures and sounds) is on your phone alone; we hold no copy. To delete it all, uninstall the app or clear its data in the phone's settings. What you published in "Hayy Voice" you erase with "Delete my account and posts" inside it (above), or write to us and we erase it.</p>
+<p>Everything Hayy keeps (settings, downloads, logs, your pictures and sounds) is on your phone alone; we hold no copy. To delete it all, uninstall the app or clear its data in the phone's settings. What you published in "Hayy Voice" you erase with "Delete my account and posts" inside it (above), or write to us and we erase it. What you added in "Nearby mosques" is covered in its section above.</p>
 
 <h2>Changes</h2>
-<p>The "Hayy Voice" community services are optional and work only once you sign in and consent (above). Should another service be added that needs an account or sends data, it will work only with your consent, and this page will be updated before it.</p>
+<p>The community services ("Hayy Voice" and adding in "Nearby mosques") are optional and work only once you sign in and consent (above). Should another service be added that needs an account or sends data, it will work only with your consent, and this page will be updated before it.</p>
 
 <h2>Contact</h2>
 <p><a href="mailto:marsa.fde@gmail.com">marsa.fde@gmail.com</a></p>
