@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>«حيّ» · سياسة الخصوصيّة</title>
-<!-- 1.7.0 (3 Dec 2026), his «انا بصراحة عايز الايميلات لان انا الاسامي كلها وهمية جدا»: the server keeps the
+<!-- 1.7.1 (3 Dec 2026), his «على الأقل يفضل مثلا 90 يوم»: the phone keeps the signed-in account up to 90 days.
+     1.7.0 (3 Dec 2026), his «انا بصراحة عايز الايميلات لان انا الاسامي كلها وهمية جدا»: the server keeps the
      account's email, seen by the administrator alone (sign-in and review lines).
      1.6.0 (16 Nov 2026), his «وصفحة الخصوصية الخاصة بالبرنامج» — brought up to beta.286: «راديو حيّ» (the day's plan from our server with no account, its spare file on GitHub, its ayat from the recitations' sources), the trial build's check for a newer version, «تحديث البرنامج» opening the browser, Cloudflare's relay for a live room, a mosque's «مسؤول» request and «إدارة حيّ»'s review, «الطريق» by Apple Maps on the iPhone, the header's version (it still said 1.4.1); the iPhone section from the iPhone session's draft (TestFlight, the alarm asked only when he turns it on, the precise place in «مساجد قريبة») · 1.5.1 (14 Nov 2026), his «إضافة مسجد»: the map from tiles.openfreemap.org («من الخريطة») and a pasted location read on the phone or, a short Google link, followed by our server · 1.5.0 (14 Nov 2026), his «أيوه ضيفه» on the precise place: + «مساجد قريبة» (the list by its 2 km square, the point checked once and not kept, a place or a word kept with the account number, the walk via OpenRouteService from a point rounded to ~30 m, kept 30 days) + ACCESS_FINE_LOCATION only there · 1.4.1 (10 Nov 2026), published by his «أيوه، انشرها»: Codex IOS-231 — the name and account number kept from the first sign-in (intro, children), time-sensitive and the alarm not promised · 1.4.0 (10 Nov 2026), published on hayy-site by his «أيوه، انشرها»: + «على الآيفون» / "On the iPhone" (notifications, AlarmKit, location, microphone, speech recognition, add to Photos, camera line, Apple analytics) · 1.3.0 (9 Nov 2026), published on hayy-site by his «أيوه، انشرها»: + «صوت حيّ» (Cloudflare Worker hayy-community.hayy-app.workers.dev, Google sign-in) · 1.2.2's download service (dataSync, beta.164) and listening log (counters only) · static, no script -->
 <style>
@@ -35,7 +36,7 @@
 
 <section lang="ar" dir="rtl">
 <h1>«حيّ» · سياسة الخصوصيّة</h1>
-<p class="muted">النسخة 1.7.0 — ٣ ديسمبر ٢٠٢٦ · التطبيق <code>app.hayy.adhan</code> · العنوان: https://hatem240.github.io/hayy-site/privacy/</p>
+<p class="muted">النسخة 1.7.1 — ٣ ديسمبر ٢٠٢٦ · التطبيق <code>app.hayy.adhan</code> · العنوان: https://hatem240.github.io/hayy-site/privacy/</p>
 
 <p>«حيّ» تطبيق أذان ومواقيت وأذكار وقرآن، مجّانيّ خالص لوجه الله، <strong>بلا إعلانات ولا تتبّع، ولا حساب إلّا إن اخترت «صوت حيّ» بنفسك</strong>. المواقيت وحساب القبلة والأذكار والإعدادات كلّها تعمل وتُحفظ على هاتفك، ولا نجمع عنك شيئًا منها. ولا يُحفظ عندنا شيء إلّا إن دخلت بحساب Google في «صوت حيّ» أو «مساجد قريبة»: اسمك ورقم حسابك عند Google من أوّل دخول، وما تنشره أو تضيفه أنت فيهما (تحت).</p>
 
@@ -58,7 +59,7 @@
 <h2>«صوت حيّ» (اختياريّ)</h2>
 <p>«صوت حيّ» مساحة لحلقات صوتيّة وبثّ مباشر بين المستخدمين. لا يعمل إلّا إن دخلت بحساب Google بنفسك ووافقت على شروطه. خادمه على Cloudflare (<code>hayy-community.hayy-app.workers.dev</code>)، وهذا ما يحدث فيه:</p>
 <ul>
-<li><strong>الدخول:</strong> يرسل «حيّ» رمز الدخول الذي تعطيه Google، فيتأكّد الخادم منه. يحفظ الخادم رقم حسابك عند Google واسمك وبريدك فيه. البريد يراه مدير «حيّ» وحده، ليعرف أصحاب الحسابات ويتواصل معهم عند الحاجة، ولا يظهر لأيّ مستخدم آخر، ولا يُباع ولا يُشارك مع أحد، ويُمحى مع حسابك. ولا يظهر رقم حسابك لأحد. ويعطيك جلسة صالحة ٢٤ ساعة.</li>
+<li><strong>الدخول:</strong> يرسل «حيّ» رمز الدخول الذي تعطيه Google، فيتأكّد الخادم منه. يحفظ الخادم رقم حسابك عند Google واسمك وبريدك فيه. البريد يراه مدير «حيّ» وحده، ليعرف أصحاب الحسابات ويتواصل معهم عند الحاجة، ولا يظهر لأيّ مستخدم آخر، ولا يُباع ولا يُشارك مع أحد، ويُمحى مع حسابك. ولا يظهر رقم حسابك لأحد. ويعطيك جلسة صالحة ٢٤ ساعة. ويحفظ هاتفك وحده اسمك وبريدك ودورك في «حيّ» حتى ٩٠ يومًا، لتبقى داخلًا ولو تعذّر الوصول إلى الخادم؛ وتُمحى بالخروج من الحساب.</li>
 <li><strong>ما تنشره:</strong> الحلقة التي تسجّلها وتختار نشرها (الصوت وعنوانها ووصفها واسمك عليها) تُحفظ على Cloudflare، وتبقى «قيد المراجعة» لا يسمعها أحد حتّى تُعتمد.</li>
 <li><strong>البلاغات والحظر:</strong> البلاغ الذي ترسله (ما بلّغت عنه وسببه) وقائمة من حظرتهم.</li>
 <li><strong>البثّ المباشر:</strong> يمرّ الخادم رسائل الاتصال بين المشاركين في الذاكرة فقط، وتُمسح حين تنتهي الغرفة. والميكروفون لا يُنقل إلّا حين تبدأ البثّ أو تتكلّم فيه. والصوت يذهب بين الهواتف مباشرة، أو عبر مُرحِّل Cloudflare (أعلاه) مشفّرًا حين يتعذّر ذلك.</li>
@@ -135,7 +136,7 @@
 
 <section lang="en" dir="ltr">
 <h1>Hayy · Privacy policy</h1>
-<p class="muted">Version 1.7.0 · 3 December 2026 · app <code>app.hayy.adhan</code> · address: https://hatem240.github.io/hayy-site/privacy/</p>
+<p class="muted">Version 1.7.1 · 3 December 2026 · app <code>app.hayy.adhan</code> · address: https://hatem240.github.io/hayy-site/privacy/</p>
 
 <p>Hayy is a free prayer-times, adhan, adhkar and Quran app, made purely for the sake of God, with <strong>no ads and no tracking, and no account unless you choose "Hayy Voice" yourself</strong>. Prayer times, the qibla, the adhkar and your settings all work and stay on your phone, and we collect none of it. Nothing is kept on our side unless you sign in with Google in "Hayy Voice" or "Nearby mosques": your name and Google account number from your first sign-in, and what you publish or add there (below).</p>
 
@@ -158,7 +159,7 @@
 <h2>"Hayy Voice" (optional)</h2>
 <p>"Hayy Voice" is a space for audio episodes and live rooms between users. It works only if you sign in with a Google account yourself and accept its terms. Its server is on Cloudflare (<code>hayy-community.hayy-app.workers.dev</code>), and this is what happens there:</p>
 <ul>
-<li><strong>Signing in:</strong> Hayy sends the sign-in token Google gives it, and the server checks it. The server keeps your Google account number, your name and your email on it. The email is seen by Hayy's administrator alone, to know who holds the accounts and to reach them when needed; no other user sees it, it is never sold or shared, and it is erased with your account. Your account number is shown to no one. You get a session valid for 24 hours.</li>
+<li><strong>Signing in:</strong> Hayy sends the sign-in token Google gives it, and the server checks it. The server keeps your Google account number, your name and your email on it. The email is seen by Hayy's administrator alone, to know who holds the accounts and to reach them when needed; no other user sees it, it is never sold or shared, and it is erased with your account. Your account number is shown to no one. You get a session valid for 24 hours. Your phone alone keeps your name, email and role in Hayy for up to 90 days, so you stay signed in when the server cannot be reached; signing out erases them.</li>
 <li><strong>What you publish:</strong> an episode you record and choose to publish (the audio, its title, description and your name on it) is stored on Cloudflare and stays "under review", heard by no one, until approved.</li>
 <li><strong>Reports and blocking:</strong> a report you send (what you reported and why) and the list of people you blocked.</li>
 <li><strong>Live rooms:</strong> the server passes the connection messages between participants in memory only, erased when the room ends. The microphone is carried only when you start or speak in a room. The audio goes between the phones directly, or encrypted through Cloudflare's relay (above) when that is not possible.</li>
