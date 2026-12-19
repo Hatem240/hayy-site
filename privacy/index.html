@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>«حيّ» · سياسة الخصوصيّة</title>
-<!-- 1.9.0 (18 Dec 2026), his «أيوه جهّزهم وارفع»: one build for everyone (455) — «تجارب «حيّ»», the two tests for invited e-mails only
+<!-- 1.10.0 (20 Dec 2026), his «أيوه، ابنيها وانشرها» (457): the voice test's one agreement of 19 Dec (ten readings, the team listens, sharing with other researchers with nothing that tells who the reader is), the review copy, and the listening model now from Hayy's server on Cloudflare.
+     1.9.0 (18 Dec 2026), his «أيوه جهّزهم وارفع»: one build for everyone (455) — «تجارب «حيّ»», the two tests for invited e-mails only
      (the voice kept 90 days at most for training, then wiped; the prayer times by the city's name alone), from the 15 Dec draft.
      1.8.0 (13 Dec 2026), the iPhone's App Store copy: Sign in with Apple beside Google (his «خلي في دخول بأبل كمان، وخلي جوجل»): its token checked, its account number/name/email kept like Google's, Apple's private relay email, the account deletion that tells Apple.
      1.7.1 (3 Dec 2026), his «على الأقل يفضل مثلا 90 يوم»: the phone keeps the signed-in account up to 90 days.
@@ -39,7 +40,7 @@
 
 <section lang="ar" dir="rtl">
 <h1>«حيّ» · سياسة الخصوصيّة</h1>
-<p class="muted">النسخة 1.9.0 — ١٨ ديسمبر ٢٠٢٦ · التطبيق <code>app.hayy.adhan</code> · العنوان: https://hatem240.github.io/hayy-site/privacy/</p>
+<p class="muted">النسخة 1.10.0 — ٢٠ ديسمبر ٢٠٢٦ · التطبيق <code>app.hayy.adhan</code> · العنوان: https://hatem240.github.io/hayy-site/privacy/</p>
 
 <p>«حيّ» تطبيق أذان ومواقيت وأذكار وقرآن، مجّانيّ خالص لوجه الله، <strong>بلا إعلانات ولا تتبّع، ولا حساب إلّا إن اخترت «صوت حيّ» بنفسك</strong>. المواقيت وحساب القبلة والأذكار والإعدادات كلّها تعمل وتُحفظ على هاتفك، ولا نجمع عنك شيئًا منها. ولا يُحفظ عندنا شيء إلّا إن دخلت بحساب Google أو Apple في «صوت حيّ» أو «مساجد قريبة»: اسمك ورقم حسابك عند Google أو Apple من أوّل دخول، وما تنشره أو تضيفه أنت فيهما (تحت).</p>
 
@@ -49,10 +50,10 @@
 <p>لا يتّصل «حيّ» بالإنترنت إلّا ليُنزّل ملفًّا تطلبه أنت (تضغط «تنزيل»، أو تشغّل تلاوة آية لم تُنزَّل بعد، أو تطلب شرح حديث)، أو حين تستعمل «صوت حيّ» أو «مساجد قريبة» أو «راديو حيّ» بنفسك. ولا يتّصل إلّا بهذه المصادر:</p>
 <div class="wrap"><table>
 <tr><th>الوجهة</th><th>ما يُنزَّل منها</th></tr>
-<tr><td><code>raw.githubusercontent.com</code></td><td>ملفّات «حيّ» من مستودعه العامّ على GitHub: صفحات المصحف المصوَّر وخطوطه، والتفسير، وكتب الحديث، ونموذج المتابعة بالصوت، والوسائط، والملفّ الاحتياطيّ لبرنامج «راديو حيّ». والنسخة التجريبيّة (التي تُنزَّل من خارج المتجر) تسأل منه عن رقم آخر نسخة حين تفتحها؛ نسخة المتجر لا تفعل ذلك.</td></tr>
+<tr><td><code>raw.githubusercontent.com</code></td><td>ملفّات «حيّ» من مستودعه العامّ على GitHub: صفحات المصحف المصوَّر وخطوطه، والتفسير، وكتب الحديث، والوسائط، ونموذج المتابعة بالصوت إن تعذّر تنزيله من خادم «حيّ»، والملفّ الاحتياطيّ لبرنامج «راديو حيّ». والنسخة التجريبيّة (التي تُنزَّل من خارج المتجر) تسأل منه عن رقم آخر نسخة حين تفتحها؛ نسخة المتجر لا تفعل ذلك.</td></tr>
 <tr><td><code>tanzil.net</code> · <code>everyayah.com</code> · <code>quran.ksu.edu.sa</code></td><td>تلاوة الآية بصوت القارئ الذي تختاره، ملفّ لكلّ آية. ومنها آيات «راديو حيّ» حين تشغّله.</td></tr>
 <tr><td><code>hadeethenc.com</code></td><td>الشرح المختصر لحديث واحد حين تضغط «الشرح المختصر».</td></tr>
-<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>خادم «حيّ» على Cloudflare: «صوت حيّ» حين تفتحه أو تسجّل الدخول أو تنشر أو تبلّغ، و«مساجد قريبة» وأقرب مسجد في الرئيسيّة (تفاصيلهما تحت)، وبرنامج اليوم لـ«راديو حيّ» حين تفتحه أو تشغّله (سؤال بلا حساب ولا موقع، مرّة كلّ ربع ساعة).</td></tr>
+<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>خادم «حيّ» على Cloudflare: «صوت حيّ» حين تفتحه أو تسجّل الدخول أو تنشر أو تبلّغ، و«مساجد قريبة» وأقرب مسجد في الرئيسيّة (تفاصيلهما تحت)، وبرنامج اليوم لـ«راديو حيّ» حين تفتحه أو تشغّله (سؤال بلا حساب ولا موقع، مرّة كلّ ربع ساعة)، وقائمة التفاسير المسموعة المنشورة (بلا حساب)، ونموذج المتابعة بالصوت حين تطلب تنزيله (بلا حساب، مرّة واحدة).</td></tr>
 <tr><td><code>tiles.openfreemap.org</code></td><td>صور الخريطة (من OpenStreetMap) حين تختار مكان مسجد «من الخريطة» في «إضافة مسجد». تأخذ المنطقة التي تعرضها الخريطة، بلا حساب ولا اسم.</td></tr>
 <tr><td><code>turn.cloudflare.com</code></td><td>مُرحِّل Cloudflare للبثّ المباشر في «صوت حيّ»: يمرّ منه صوت الغرفة مشفّرًا حين لا يصل هاتفان ببعضهما مباشرة، ولا يُحفظ.</td></tr>
 </table></div>
@@ -86,9 +87,10 @@
 <h2>«تجارب «حيّ»» (بالدعوة وحدها)</h2>
 <p>اختباران في «حيّ»، لا يراهما إلّا من أضفنا بريده ودخل به بحساب Google. من لم ندعُه لا يظهر له شيء منهما، ولا يُرسَل منه شيء.</p>
 <ul>
-<li><strong>اختبار الصوت:</strong> للكبار (١٨ سنة فأكثر)، ولا يبدأ إلّا بعد موافقتك في صفحته. يُرسَل تسجيل ستّ قراءات، ثمّ قراءتك كلّ مرّة تستعمل «سمّع بصوتك» ما دام الاختبار مفعّلًا عندك. ومع كلّ تسجيل: الآيات المقروءة، وما سمعه «حيّ» منها، ونوع الهاتف، ونسخة «حيّ»، وهل الصوت لرجل أم لامرأة، والفئة العمريّة.</li>
-<li><strong>لماذا، وإلى متى:</strong> لندرّب محرّك السمع في «حيّ» على أصوات الناس ونقيسه. نحتفظ بالتسجيل مؤقّتًا، ٩٠ يومًا على الأكثر، ثمّ يُمسح. يُحفظ في مكان خاصّ على Cloudflare برقم لا باسمك ولا ببريدك، ويُنقل إلى جهاز التدريب عندنا، وقد يكون جهازًا مستأجرًا يُمسح منه بعد التدريب. لا ننشره ولا نبيعه، ولا يسمعه أحد من فريق «حيّ» إلّا إن وافقت على ذلك وحده.</li>
-<li><strong>الإيقاف والمسح:</strong> توقف الإرسال متى شئت، و«امسح تسجيلاتي كلها» تمسحها من الخادم في الحال ومن جهاز التدريب في أوّل نقل بعدها (أسبوعيًّا). وحذف حسابك يمسحها كذلك. وما تعلّمه المحرّك قبل المسح يبقى فيه، من غير صوتك.</li>
+<li><strong>اختبار الصوت:</strong> للكبار (١٨ سنة فأكثر)، ولا يبدأ إلّا بعد موافقتك في صفحته. يُرسَل تسجيل عشر قراءات قصيرة، وبعد أوّل ستّ منها قراءتك كلّ مرّة تستعمل «سمّع بصوتك» ما دام الإرسال مفعّلًا عندك. ومع كلّ تسجيل: الآيات المقروءة، وما سمعه «حيّ» منها، وجوابك إن سألك «انت قلت إيه هنا؟»، ونوع الهاتف، ونسخة «حيّ»، وهل الصوت لرجل أم لامرأة، والفئة العمريّة.</li>
+<li><strong>لماذا، وإلى متى:</strong> لندرّب محرّك السمع في «حيّ» على أصوات الناس ونقيسه، ولأغراض البحث. نحتفظ بالتسجيل مؤقّتًا، ٩٠ يومًا على الأكثر عندنا، ثمّ يُمسح. يُحفظ في مكان خاصّ على Cloudflare برقم لا باسمك ولا ببريدك، ويُنقل إلى جهاز التدريب عندنا، وقد يكون جهازًا مستأجرًا يُمسح منه بعد التدريب. ونسخة المراجعة في مجلّد خاصّ بنا على Google Drive، ومعها قائمة سرّيّة عندنا وحدنا تربط الرقم بمن دعوناه لنراسله.</li>
+<li><strong>من يسمعه:</strong> قد يسمع أحد من فريق «حيّ» التسجيل ليراجع المحرّك. وقد نشارك التسجيلات مع باحثين آخرين لأغراض البحث وحدها، من غير اسمك ولا بريدك ولا أيّ شيء يعرّف بك. وهذا كلّه جزء من الموافقة الواحدة التي تقرؤها قبل أن تبدأ. ولا نبيع التسجيلات ولا ننشرها للعامّة.</li>
+<li><strong>الإيقاف والمسح:</strong> توقف الإرسال متى شئت، و«امسح تسجيلاتي كلها» تمسحها من الخادم في الحال، ومن جهاز التدريب ونسخة المراجعة في أوّل نقل بعدها (أسبوعيًّا). وحذف حسابك يمسحها كذلك. وما تعلّمه المحرّك قبل المسح يبقى فيه من غير صوتك، وما شاركناه قبل المسح يبقى عند الباحثين من غير اسمك.</li>
 <li><strong>اختبار المواعيد:</strong> تقول متى سمعت أذان الجامع حولك. يُرسَل اسم المدينة التي يحسب عليها «حيّ»، والصلاة ويومها، وميعاد «حيّ» والفرق بينه وبين الأذان، وهل رنّ التنبيه، ونسخة «حيّ». لا يُرسَل مكانك. ويبقى ذلك برقم حسابك حتّى تحذفه أو تراسلنا لنمسحه.</li>
 </ul>
 
@@ -148,7 +150,7 @@
 
 <section lang="en" dir="ltr">
 <h1>Hayy · Privacy policy</h1>
-<p class="muted">Version 1.9.0 · 18 December 2026 · app <code>app.hayy.adhan</code> · address: https://hatem240.github.io/hayy-site/privacy/</p>
+<p class="muted">Version 1.10.0 · 20 December 2026 · app <code>app.hayy.adhan</code> · address: https://hatem240.github.io/hayy-site/privacy/</p>
 
 <p>Hayy is a free prayer-times, adhan, adhkar and Quran app, made purely for the sake of God, with <strong>no ads and no tracking, and no account unless you choose "Hayy Voice" yourself</strong>. Prayer times, the qibla, the adhkar and your settings all work and stay on your phone, and we collect none of it. Nothing is kept on our side unless you sign in with Google or Apple in "Hayy Voice" or "Nearby mosques": your name and Google or Apple account number from your first sign-in, and what you publish or add there (below).</p>
 
@@ -158,10 +160,10 @@
 <p>Hayy goes online only to download a file you ask for (you tap "Download", play a verse's recitation not yet downloaded, or ask for a hadith's explanation), or when you use "Hayy Voice", "Nearby mosques" or "Hayy Radio" yourself, and only these places:</p>
 <div class="wrap"><table>
 <tr><th>Destination</th><th>What is downloaded</th></tr>
-<tr><td><code>raw.githubusercontent.com</code></td><td>Hayy's own files from its public GitHub repository: the printed Mushaf's pages and fonts, tafsir, hadith books, the follow-by-voice model, media, and the spare file of "Hayy Radio"'s programme. The trial build (installed from outside the store) asks it for the latest version's number when you open it; the store build does not.</td></tr>
+<tr><td><code>raw.githubusercontent.com</code></td><td>Hayy's own files from its public GitHub repository: the printed Mushaf's pages and fonts, tafsir, hadith books, media, the follow-by-voice model when it cannot be downloaded from Hayy's server, and the spare file of "Hayy Radio"'s programme. The trial build (installed from outside the store) asks it for the latest version's number when you open it; the store build does not.</td></tr>
 <tr><td><code>tanzil.net</code> · <code>everyayah.com</code> · <code>quran.ksu.edu.sa</code></td><td>A verse's recitation by the reciter you choose, one file per verse. This includes the verses of "Hayy Radio" when you play it.</td></tr>
 <tr><td><code>hadeethenc.com</code></td><td>The short explanation of one hadith, when you tap it.</td></tr>
-<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>Hayy's server on Cloudflare: "Hayy Voice" when you open it, sign in, publish or report, and "Nearby mosques" with the nearest mosque on the home screen (details below), and the day's programme of "Hayy Radio" when you open or play it (asked with no account or location, once every quarter of an hour).</td></tr>
+<tr><td><code>hayy-community.hayy-app.workers.dev</code></td><td>Hayy's server on Cloudflare: "Hayy Voice" when you open it, sign in, publish or report, and "Nearby mosques" with the nearest mosque on the home screen (details below), and the day's programme of "Hayy Radio" when you open or play it (asked with no account or location, once every quarter of an hour), the list of the published audio tafsir (no account), and the follow-by-voice model when you ask to download it (no account, once).</td></tr>
 <tr><td><code>tiles.openfreemap.org</code></td><td>The map's pictures (from OpenStreetMap) when you pick a mosque's point "from the map" in "Add a mosque". It receives the area the map shows, with no account or name.</td></tr>
 <tr><td><code>turn.cloudflare.com</code></td><td>Cloudflare's relay for live rooms in "Hayy Voice": the room's audio passes through it encrypted when two phones cannot reach each other directly, and is not kept.</td></tr>
 </table></div>
@@ -195,9 +197,10 @@
 <h2>"Hayy tests" (by invitation only)</h2>
 <p>Two tests in Hayy, seen only by people whose email we added and who signed in with it through Google. Anyone not invited sees neither, and nothing is sent from them.</p>
 <ul>
-<li><strong>The voice test:</strong> for adults (18 and over), and only after you agree on its page. The recordings of six readings are sent, then your reading each time you use "recite by voice" while the test is on for you. With each recording: the ayat read, what Hayy heard of them, the phone's model, Hayy's version, whether the voice is a man's or a woman's, and the age group.</li>
-<li><strong>Why, and for how long:</strong> to train Hayy's listening engine on people's voices and to measure it. A recording is kept temporarily, 90 days at most, then wiped. It is stored in a private place on Cloudflare under a number, not your name or email, and moved to our training computer, which may be a rented one that is wiped after the training. We neither publish nor sell it, and no one of Hayy's team listens to it unless you agree to that separately.</li>
-<li><strong>Stopping and wiping:</strong> you stop the sending whenever you like, and "wipe all my recordings" wipes them from the server at once and from the training computer at its next move (weekly). Deleting your account wipes them too. What the engine learnt before that stays in it, without your voice.</li>
+<li><strong>The voice test:</strong> for adults (18 and over), and only after you agree on its page. The recordings of ten short readings are sent and, after the first six, your reading each time you use "recite by voice" while the sending is on for you. With each recording: the ayat read, what Hayy heard of them, your answer if it asks what you said at a word, the phone's model, Hayy's version, whether the voice is a man's or a woman's, and the age group.</li>
+<li><strong>Why, and for how long:</strong> to train Hayy's listening engine on people's voices, to measure it, and for research. A recording is kept temporarily, 90 days at most with us, then wiped. It is stored in a private place on Cloudflare under a number, not your name or email, and moved to our training computer, which may be a rented one that is wiped after the training. The copy for review is in a private folder of ours on Google Drive, with a confidential list, ours alone, that ties the number to the person we invited so that we can write to them.</li>
+<li><strong>Who hears it:</strong> someone of Hayy's team may listen to a recording to review the engine. We may share the recordings with other researchers, for research only, without your name, your email or anything that identifies you. All of this is part of the one agreement you read before you start. We neither sell the recordings nor publish them to the public.</li>
+<li><strong>Stopping and wiping:</strong> you stop the sending whenever you like, and "wipe all my recordings" wipes them from the server at once, and from the training computer and the review copy at the next move (weekly). Deleting your account wipes them too. What the engine learnt before that stays in it, without your voice, and what was shared before it stays with the researchers, without your name.</li>
 <li><strong>The prayer times test:</strong> you say when you heard the adhan of the mosque around you. What is sent: the name of the city Hayy calculates for, the prayer and its day, Hayy's time and the difference, whether the alert sounded, and Hayy's version. Your location is not sent. It stays under your account number until you delete the account or write to us to wipe it.</li>
 </ul>
 
