@@ -1,37 +1,15 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>«حيّ» · مواقيت الصلاة والأذان والأذكار والقرآن</title>
-<meta name="description" content="«حيّ» تطبيق مواقيت الصلاة والأذان والأذكار والقرآن، مجاني بلا إعلانات ولا حساب ولا تتبّع.">
-<!-- 4 Nov 2026: a holding page until the site itself; the privacy policy at privacy/ · static, no script -->
-<style>
-  :root { --bg: #f7f8f6; --ink: #1d2a24; --muted: #5b6b63; --line: #d9e0dc; --accent: #2f6b55; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #121815; --ink: #e6ece8; --muted: #9fb0a7; --line: #2a3530; --accent: #7fc4a6; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
-         line-height: 1.7; font-size: 18px; }
-  main { max-width: 640px; margin: 0 auto; padding: 64px 16px 48px; text-align: center; }
-  h1 { font-size: 3em; margin: 0; color: var(--accent); }
-  .muted { color: var(--muted); }
-  hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
-  a { color: var(--accent); }
-  [lang="en"] { direction: ltr; }
-</style>
-</head>
-<body>
-<main>
-  <h1>حيّ</h1>
-  <p>مواقيت الصلاة والأذان والأذكار والقرآن.<br>مجاني، بلا إعلانات ولا حساب ولا تتبّع.</p>
-  <p class="muted">على أندرويد: <a href="https://play.google.com/store/apps/details?id=app.hayy.adhan">نزّله من جوجل بلاي</a><br>على الآيفون: <a href="get/#iphone">اطلب دعوة التجربة</a></p>
-  <p><a href="privacy/">سياسة الخصوصيّة</a> · <a href="mailto:marsa.fde@gmail.com">راسلنا</a></p>
-  <hr>
-  <p lang="en">Hayy: prayer times, adhan, adhkar and Quran. Free, with no ads, no account and no tracking.<br>
-  <span class="muted"><a href="https://play.google.com/store/apps/details?id=app.hayy.adhan">Get it on Google Play</a></span><br>
-  <a href="privacy/">Privacy policy</a> · <a href="mailto:marsa.fde@gmail.com">Contact</a></p>
-</main>
-</body>
-</html>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><script>/* only picks which store comes first; sends nothing */if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.documentElement.classList.add("ios")</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>حيّ: مواقيت الصلاة والأذان</title><meta name="description" content="«حيّ»: مواقيت الصلاة والأذان والأذكار والمصحف، على Google Play وApp Store. مجاني وبلا إعلانات."><style>@font-face{font-family:Ruqaa;src:url(fonts/ruqaa.woff);font-display:swap}@font-face{font-family:Cairo;src:url(fonts/cairo.woff);font-weight:600;font-display:swap}@font-face{font-family:Cairo;src:url(fonts/cairob.woff);font-weight:800;font-display:swap}
+:root{--bg:#f3ead8;--ink:#33291a;--mut:#6b5b41;--h:#1b5a45;--gold:#b98d3c;--card:#fffaf0;--btn:#1b5a45;--on:#fff7e2;--w:url(get/img/weave.webp)}
+@media(prefers-color-scheme:dark){:root{--bg:#0f2f26;--ink:#f2e6c8;--mut:#c4b994;--h:#ecc877;--gold:#d9b25f;--card:#14392e;--btn:#ecc877;--on:#17342b;--w:url(get/img/weave_night.webp)}}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--w) 0 0/400px var(--bg);font:600 17px/1.75 Cairo,"Segoe UI",Tahoma,sans-serif}
+main{max-width:980px;margin:auto;padding:36px max(18px,env(safe-area-inset-left)) 48px;display:grid;grid-template-columns:minmax(0,1fr);gap:52px}
+h1,h2{font-family:Ruqaa,serif;color:var(--h);margin:0;line-height:1.3}h1{font-size:112px;line-height:1.15}h2{font-size:38px;margin-bottom:14px}p{margin:0}.mut{color:var(--mut)}a{color:var(--h)}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:center}.tag{font-family:Ruqaa,serif;font-size:32px;line-height:1.45;margin:4px 0 10px;text-wrap:balance}
+.ph{border:9px solid #15130f;border-radius:38px;overflow:hidden;background:#15130f;box-shadow:0 0 0 2px var(--gold),0 20px 44px #0005;margin:0}.ph img{display:block;width:100%;height:auto}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:500px;margin-top:22px}.get{display:block;text-align:center;text-decoration:none;padding:13px 16px;border-radius:18px;font-weight:800;font-size:19px;line-height:1.5;background:var(--card);color:var(--h);border:2px solid var(--gold)}
+.get small{display:block;font-weight:600;font-size:14px;opacity:.85}.get:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.main{background:var(--btn);color:var(--on)}html.ios .main{background:var(--card);color:var(--h)}html.ios .apple{background:var(--btn);color:var(--on);order:-1}
+.strip{display:flex;gap:18px;overflow-x:auto;padding:4px 4px 16px;scroll-snap-type:x proximity}.strip figure{margin:0;flex:0 0 206px;scroll-snap-align:start}.strip .ph{border-width:6px;border-radius:28px}figcaption{text-align:center;margin-top:12px;font-size:14px;line-height:1.5;color:var(--mut)}figcaption b{display:block;font:700 22px/1.4 Ruqaa,serif;color:var(--h)}
+.f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}.f li,.note{background:var(--card);border:1.5px solid var(--gold);border-radius:18px;padding:14px 18px;font-size:15px;line-height:1.7}.f b{display:block;font:700 24px/1.45 Ruqaa,serif;color:var(--h)}
+footer{border-top:1.5px solid var(--gold);padding-top:18px;font-size:14px;color:var(--mut);display:grid;gap:8px}[lang=en]{direction:ltr;text-align:left}
+@media(max-width:700px){main{gap:40px;padding-top:22px}.hero{grid-template-columns:1fr;text-align:center;gap:26px}h1{font-size:92px}.tag{font-size:27px}.hero .ph{width:230px;margin:auto}.cta{margin-inline:auto}.f{grid-template-columns:1fr 1fr;gap:10px}.f li{padding:12px}.f b{font-size:21px}}</style></head><body><main><section class="hero" id="get"><div id="iphone"><h1 id="play">حيّ</h1><p class="tag">مواقيت الصلاة والأذان، والمصحف والأذكار</p><p class="mut">مجاني لوجه الله، بلا إعلانات، ومش محتاج حساب.</p><div class="cta"><a class="get main" href="https://play.google.com/store/apps/details?id=app.hayy.adhan">Google Play<small>لأندرويد</small></a><a class="get apple" href="https://apps.apple.com/app/id6834299878">App Store<small>للآيفون</small></a></div></div><figure class="ph"><img src="get/img/s_home.webp" width="540" height="1077" alt="الرئيسية في «حيّ»: مواقيت القاهرة والباقي على الظهر"></figure></section><p><a href="get/">شوف البرنامج من جوّه ←</a></p><footer><p><a href="./">«حيّ»</a> · <a href="privacy/">سياسة الخصوصيّة</a> · <a href="mailto:marsa.fde@gmail.com">راسلنا</a></p><p lang="en">Hayy: prayer times, adhan, adhkar and the Mushaf, anywhere in the world and in 7 languages. Free, with no ads and no account needed. <a href="https://play.google.com/store/apps/details?id=app.hayy.adhan">Google Play</a> · <a href="https://apps.apple.com/app/id6834299878">App Store</a></p></footer></main></body></html>
